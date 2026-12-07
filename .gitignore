@@ -1,0 +1,45 @@
+# === Senhas e chaves: NUNCA vão para o GitHub ===
+config.yaml
+**/config.yaml
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials*.json
+
+# === Ambientes Python e caches (recriáveis) ===
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+node_modules/
+
+# === Bot de notícias: logs, estado e cópias de trabalho ===
+bot-noticias/*.log
+bot-noticias/*.json
+bot-noticias/custos_ia.csv
+bot-noticias/backup_*/
+
+# === Mídia pesada (fica no Google Drive) ===
+*.mp4
+*.mov
+*.webm
+*.m4a
+*.mp3
+*.wav
+*.zip
+social-media/video/referencias/
+
+# === Projetos de terceiros com git próprio ===
+social-media/video/VoiceStudio/
+
+# === Obsidian: estado da tela muda a cada clique ===
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# === Sistema ===
+desktop.ini
+Thumbs.db
+.DS_Store

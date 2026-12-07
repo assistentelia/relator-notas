@@ -1,0 +1,85 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #f7f4ef; overflow: hidden; font-family: Inter, sans-serif; color: #0a2540; }
+    .i-kick { position: absolute; left: 140px; top: 300px; font: 900 28px Inter, sans-serif; letter-spacing: .14em; color: #2ea064; }
+    .i-title { position: absolute; left: 140px; top: 340px; width: 780px; font: 700 80px "Playfair Display", serif; letter-spacing: -0.02em; line-height: 1.05; }
+    .i-chart { position: absolute; left: 150px; top: 560px; width: 760px; height: 620px; perspective: 1400px; }
+    .i-stage { position: absolute; inset: 0; transform-style: preserve-3d; }
+    .i-col { position: absolute; bottom: 90px; width: 170px; }
+    .i-bar { position: absolute; bottom: 0; left: 0; width: 170px; transform-origin: 50% 100%; }
+    .i-front { position: absolute; inset: 0; border-radius: 6px 6px 0 0; }
+    .i-side { position: absolute; top: 0; right: -38px; width: 38px; height: 100%; transform: skewY(-35deg); transform-origin: left top; filter: brightness(.75); }
+    .i-top { position: absolute; top: -27px; left: 19px; width: 170px; height: 27px; transform: skewX(-55deg); filter: brightness(1.15); }
+    .i-val { position: absolute; left: 0; width: 210px; text-align: center; font: 900 54px Inter, sans-serif; }
+    .i-lbl { position: absolute; left: 0; bottom: -80px; width: 190px; text-align: center; font: 700 30px Inter, sans-serif; color: #33485f; line-height: 1.15; }
+    .i-base { position: absolute; left: 0; right: 0; bottom: 88px; height: 4px; background: #0a2540; }
+    .i-phone { position: absolute; left: 290px; top: 530px; width: 500px; height: 590px; perspective: 1600px; }
+    .i-ph { position: absolute; inset: 0; background: #0a2540; border-radius: 64px; padding: 22px; box-shadow: 0 40px 80px rgba(10,37,64,.35); }
+    .i-scr { width: 100%; height: 100%; background: #fff; border-radius: 46px; padding: 56px 36px 30px; overflow: hidden; }
+    .i-notch { position: absolute; left: 190px; top: 34px; width: 120px; height: 30px; background: #0a2540; border-radius: 16px; }
+    .i-app { font: 900 28px Inter, sans-serif; letter-spacing: .1em; color: #2ea064; }
+    .i-row { margin-top: 16px; border-top: 2px solid #e6e1d8; padding-top: 12px; }
+    .i-row p { font: 400 28px Inter, sans-serif; color: #5b6b7c; }
+    .i-row h3 { font: 900 56px Inter, sans-serif; }
+    .i-row h3.g { color: #2ea064; }
+    .i-note { position: absolute; left: 40px; right: 40px; bottom: 30px; font: 400 28px Inter, sans-serif; color: #5b6b7c; }
+    .i-sec { position: absolute; left: 140px; top: 1150px; display: flex; gap: 14px; }
+    .i-sec span { background: #0a2540; color: #fff; font: 700 32px Inter, sans-serif; padding: 10px 20px; border-radius: 10px; }
+    .i-line { position: absolute; left: 0; bottom: 0; height: 14px; width: 1080px; background: #2ea064; transform-origin: left center; }
+  </style>
+  <div id="root" data-composition-id="impacto" data-width="1080" data-height="1920">
+    <div class="i-kick">IMPACTO</div>
+    <h1 id="i-title" class="i-title">A hora trabalhada fica mais cara</h1>
+    <div id="i-chart" class="i-chart clip" data-start="0" data-duration="7.6">
+      <div id="i-stage" class="i-stage">
+        <div class="i-base"></div>
+        <div class="i-col" style="left:0px;height:360px">
+          <div id="i-b0" class="i-bar" style="height:360px"><div class="i-front" style="background:#9aa8b6"></div><div class="i-side" style="background:#9aa8b6"></div><div class="i-top" style="background:#9aa8b6"></div></div>
+          <div class="i-val" style="bottom:380px;color:#5b6b7c">100</div>
+          <div class="i-lbl">Hoje<br>44h</div>
+        </div>
+        <div class="i-col" style="left:270px;height:377px">
+          <div id="i-b1" class="i-bar" style="height:377px"><div class="i-front" style="background:#2ea064"></div><div class="i-side" style="background:#2ea064"></div><div class="i-top" style="background:#2ea064"></div></div>
+          <div id="i-v1" class="i-val" style="bottom:400px;color:#2ea064">+4,8%</div>
+          <div class="i-lbl">16/12/26<br>42h</div>
+        </div>
+        <div class="i-col" style="left:540px;height:396px">
+          <div id="i-b2" class="i-bar" style="height:396px"><div class="i-front" style="background:#0a2540"></div><div class="i-side" style="background:#0a2540"></div><div class="i-top" style="background:#0a2540"></div></div>
+          <div id="i-v2" class="i-val" style="bottom:420px">+10%</div>
+          <div class="i-lbl">2027<br>40h</div>
+        </div>
+      </div>
+    </div>
+    <div id="i-phone" class="i-phone clip" data-start="7.6" data-duration="6.4">
+      <div id="i-ph" class="i-ph">
+        <div class="i-notch"></div>
+        <div class="i-scr">
+          <div class="i-app">CALCULADORA · HORA EXTRA</div>
+          <div class="i-row"><p>Salário mensal (exemplo)</p><h3>R$&nbsp;2.200</h3></div>
+          <div class="i-row"><p>Hora extra hoje (44h)</p><h3>R$&nbsp;15,00</h3></div>
+          <div class="i-row"><p>Hora extra em 2027 (40h)</p><h3 class="g">R$&nbsp;<span id="i-he">15,00</span></h3></div>
+        </div>
+      </div>
+    </div>
+    <div id="i-sec" class="i-sec clip" data-start="10.6" data-duration="3.4"><span>Comércio</span><span>Serviços</span><span>Saúde</span></div>
+    <div id="i-line" class="i-line"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#i-stage", { rotateX: 0, rotateY: -14 }, { rotateX: 6, rotateY: 10, duration: 7.6, ease: "sine.inOut" }, 0);
+    tl.fromTo("#i-b0", { scaleY: 1 }, { scaleY: 1, duration: 0.01 }, 0);
+    tl.fromTo("#i-b1", { scaleY: 0.954 }, { scaleY: 1, duration: 0.8, ease: "power3.out" }, 1.2);
+    tl.fromTo("#i-v1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35 }, 1.4);
+    tl.fromTo("#i-b2", { scaleY: 0.909 }, { scaleY: 1, duration: 0.8, ease: "power3.out" }, 3.6);
+    tl.fromTo("#i-v2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35 }, 3.8);
+    tl.fromTo("#i-title", { scale: 1 }, { scale: 1.03, transformOrigin: "left top", duration: 1.2 }, 5.6);
+    tl.fromTo("#i-ph", { y: 500, rotateX: 25, opacity: 0 }, { y: 0, rotateX: 0, opacity: 1, duration: 0.7, ease: "power3.out" }, 7.6);
+    tl.fromTo("#i-ph", { rotateY: 0 }, { rotateY: -8, duration: 5.6, ease: "sine.inOut", immediateRender: false }, 8.4);
+    const he = { v: 15 };
+    const out = document.getElementById("i-he");
+    tl.fromTo(he, { v: 15 }, { v: 16.5, duration: 1.2, ease: "power2.out", onUpdate: () => { out.textContent = he.v.toFixed(2).replace(".", ","); } }, 9.0);
+    tl.fromTo("#i-sec span", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, stagger: 0.25 }, 10.6);
+    tl.fromTo("#i-line", { scaleX: 0 }, { scaleX: 1, duration: 13.9, ease: "none" }, 0);
+    window.__timelines["impacto"] = tl;
+  </script>
+</template>

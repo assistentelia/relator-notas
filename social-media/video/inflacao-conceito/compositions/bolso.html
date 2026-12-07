@@ -1,0 +1,62 @@
+<template>
+  <style>
+#root { position: absolute; inset: 0; background: #faf8f1; overflow: hidden; font-family: Inter, sans-serif; color: #14284b; }
+.frame { position: absolute; left: 60px; top: 60px; right: 60px; bottom: 60px; border: 3px solid #14284b; }
+.hd { position: absolute; left: 150px; top: 250px; display: flex; align-items: center; gap: 22px; }
+.lg { width: 104px; height: 104px; border-radius: 50%; border: 3px solid #14284b; object-fit: cover; background: #fff; }
+.hd b { display: block; font: 700 44px "Playfair Display", serif; color: #14284b; }
+.hd b i { display: inline-block; width: 34px; height: 34px; border-radius: 50%; background: #2f9be8; color: #fff; font: 900 22px Inter, sans-serif; font-style: normal; text-align: center; line-height: 34px; margin-left: 10px; vertical-align: 6px; }
+.hd span { font: 400 34px Inter, sans-serif; color: #3c4656; }
+.kick { position: absolute; left: 150px; top: 400px; font: 700 34px Inter, sans-serif; letter-spacing: .14em; color: #1f6e46; }
+.ttl { position: absolute; left: 150px; top: 452px; width: 730px; font: 900 70px "Playfair Display", serif; line-height: 1.06; color: #14284b; }
+.ul { position: absolute; left: 150px; height: 8px; width: 170px; background: #1f6e46; transform-origin: left center; }
+.ft { position: absolute; left: 150px; top: 1400px; width: 730px; border-top: 3px solid #1f6e46; padding-top: 14px; font: 400 28px Inter, sans-serif; color: #3c4656; display: flex; justify-content: space-between; }
+.ft b { color: #14284b; font-weight: 700; }
+.shadow { filter: drop-shadow(0 26px 30px rgba(20,40,75,.22)); }
+
+.b-card { position: absolute; left: 150px; width: 730px; border-radius: 22px; padding: 26px 34px; background: #fff; border: 3px solid #14284b; }
+.b-card h2 { font: 700 30px Inter, sans-serif; letter-spacing: .12em; color: #1f6e46; margin-bottom: 8px; }
+.b-c1 { top: 650px; }
+.b-c2 { top: 960px; }
+.b-row { display: flex; align-items: center; gap: 22px; font: 900 56px Inter, sans-serif; color: #14284b; }
+.b-row .ar { color: #c0392b; }
+.b-sub { font: 700 32px Inter, sans-serif; color: #3c4656; margin-top: 6px; }
+.b-bars { display: flex; gap: 34px; align-items: flex-end; height: 260px; margin-top: 8px; }
+.b-col { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.b-col span { font: 700 30px Inter, sans-serif; }
+.b-bar { width: 140px; border-radius: 12px 12px 0 0; transform-origin: bottom center; }
+.b-ttl { font: 900 40px "Playfair Display", serif; color: #14284b; margin-left: 30px; align-self: center; line-height: 1.1; }
+</style>
+  <div id="root" data-composition-id="bolso" data-width="1080" data-height="1920">
+    <div class="frame"></div><div class="hd"><img class="lg" src="assets/logo.png" alt="" /><div><b>O Relator<i>✓</i></b><span>@orelatorbr</span></div></div>
+    <div class="kick">NO SEU BOLSO</div>
+<h1 class="ttl" style="font-size:70px">O que muda para você</h1>
+<div id="b-1" class="b-card b-c1 shadow"><h2>SE VOCÊ É CLT</h2>
+  <div class="b-row"><span>R$&nbsp;3.000</span><span class="ar">→</span><span id="b-v">R$&nbsp;3.000</span></div>
+  <div class="b-sub">para encher o mesmo carrinho</div>
+</div>
+<div id="b-2" class="b-card b-c2 shadow"><h2>DONO DE NEGÓCIO</h2>
+  <div class="b-bars">
+    <div class="b-col"><div id="b-cu" class="b-bar" style="height:190px;background:#c0392b"></div><span style="color:#c0392b">Custos ↑</span></div>
+    <div class="b-col"><div id="b-lu" class="b-bar" style="height:190px;background:#1f6e46"></div><span style="color:#1f6e46">Lucro ↓</span></div>
+    <div class="b-ttl">Preço parado<br/>= lucro menor</div>
+  </div>
+</div>
+    <div class="ft"><span>Fonte: IBGE, IPCA out/2026</span><b>@orelatorbr</b></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#b-1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    const m = { v: 3000 }; const bv = document.getElementById("b-v");
+    tl.fromTo(m, { v: 3000 }, { v: 3139, duration: 0.9, ease: "power2.out", onUpdate: () => { bv.textContent = "R$\u00a0" + Math.round(m.v).toLocaleString("pt-BR"); } }, 4.9);
+    tl.fromTo("#b-v", { color: "#14284b" }, { color: "#c0392b", duration: 0.3 }, 5.8);
+    tl.fromTo("#b-1", { scale: 1 }, { scale: 1.03, transformOrigin: "left center", duration: 0.35, yoyo: true, repeat: 1, immediateRender: false }, 6.1);
+    tl.fromTo(".b-sub", { scale: 1 }, { scale: 1.06, transformOrigin: "left center", duration: 0.3, yoyo: true, repeat: 1, immediateRender: false }, 8.9);
+    tl.fromTo("#b-2", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 10.1);
+    tl.fromTo("#b-cu", { scaleY: 0.45 }, { scaleY: 1, duration: 2.0, ease: "power2.out" }, 12.3);
+    tl.fromTo("#b-lu", { scaleY: 1 }, { scaleY: 0.42, duration: 0.9, ease: "power2.inOut" }, 15.3);
+    tl.fromTo(".b-ttl", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35 }, 15.5);
+    window.__timelines["bolso"] = tl;
+  </script>
+</template>

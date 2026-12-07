@@ -1,0 +1,44 @@
+<template>
+  <style>
+#root { position: absolute; inset: 0; background: #070908; overflow: hidden; font-family: Inter, sans-serif; color: #e9ecea; }
+.tx { position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.05) 1.5px, transparent 2px), radial-gradient(rgba(46,160,100,.06) 3px, transparent 4px); background-size: 46px 46px, 131px 131px; background-position: 0 0, 23px 61px; }
+.hd { position: absolute; left: 140px; top: 300px; display: flex; align-items: center; gap: 18px; }
+.lg { width: 76px; height: 76px; border-radius: 50%; border: 3px solid #2ea064; object-fit: cover; }
+.hd b { display: block; font: 700 32px "Playfair Display", serif; color: #fff; }
+.hd span { font: 400 28px Inter, sans-serif; color: #2ea064; }
+.kick { position: absolute; left: 140px; top: 420px; font: 900 28px Inter, sans-serif; letter-spacing: .14em; color: #2ea064; }
+.ttl { position: absolute; left: 140px; top: 462px; width: 780px; font: 700 72px "Playfair Display", serif; line-height: 1.08; color: #fff; letter-spacing: -0.01em; }
+.ft { position: absolute; left: 140px; top: 1196px; width: 740px; border-top: 3px solid #2ea064; padding-top: 10px; font: 400 28px Inter, sans-serif; color: #b9c2bd; }
+.bar { position: absolute; left: 0; bottom: 0; height: 12px; width: 1080px; background: #2ea064; transform-origin: left center; }
+
+.g-list { position: absolute; left: 140px; top: 760px; width: 760px; background: #f3efe6; color: #0a2540; border-radius: 18px; padding: 30px 40px; box-shadow: 0 30px 60px rgba(0,0,0,.5); }
+.g-row { font: 700 44px Inter, sans-serif; line-height: 1.5; position: relative; }
+.g-row.out { color: #5f6461; }
+.g-strike { position: absolute; left: -6px; top: 34px; height: 6px; width: 340px; background: #d9534f; transform-origin: left center; }
+.g-row.in { color: #1a6b40; }
+</style>
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div class="tx"></div><div class="hd"><img class="lg" src="assets/logo.png" alt="" /><div><b>O Relator</b><span>@orelatorbr</span></div></div>
+    <div class="kick">INFLAÇÃO</div>
+<h1 class="ttl">O governo mudou a lista que mede a inflação</h1>
+<div class="g-list" data-layout-allow-overlap>
+  <div class="g-row out">Telefone fixo<div id="g-s1" class="g-strike"></div></div>
+  <div class="g-row out">Correio<div id="g-s2" class="g-strike" style="width:200px"></div></div>
+  <div id="g-in1" class="g-row in">+ Tablet</div>
+  <div id="g-in2" class="g-row in">+ Vacina</div>
+</div>
+    <div class="ft">Fonte: IBGE</div>
+    <div id="gancho-bar" class="bar"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#g-s1", { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.out" }, 0.3);
+    tl.fromTo("#g-s2", { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.out" }, 0.7);
+    tl.fromTo("#g-in1", { opacity: 0.25, x: -20 }, { opacity: 1, x: 0, duration: 0.3 }, 1.3);
+    tl.fromTo("#g-in2", { opacity: 0.25, x: -20 }, { opacity: 1, x: 0, duration: 0.3 }, 1.8);
+    tl.fromTo(".g-list", { scale: 1, rotation: -2 }, { scale: 1.04, rotation: -2, duration: 3.9, ease: "none" }, 0);
+    tl.fromTo("#gancho-bar", { scaleX: 0 }, { scaleX: 1, duration: 3.9, ease: "none" }, 0);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

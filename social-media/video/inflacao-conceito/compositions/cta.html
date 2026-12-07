@@ -1,0 +1,43 @@
+<template>
+  <style>
+#root { position: absolute; inset: 0; background: #faf8f1; overflow: hidden; font-family: Inter, sans-serif; color: #14284b; }
+.frame { position: absolute; left: 60px; top: 60px; right: 60px; bottom: 60px; border: 3px solid #14284b; }
+.hd { position: absolute; left: 150px; top: 250px; display: flex; align-items: center; gap: 22px; }
+.lg { width: 104px; height: 104px; border-radius: 50%; border: 3px solid #14284b; object-fit: cover; background: #fff; }
+.hd b { display: block; font: 700 44px "Playfair Display", serif; color: #14284b; }
+.hd b i { display: inline-block; width: 34px; height: 34px; border-radius: 50%; background: #2f9be8; color: #fff; font: 900 22px Inter, sans-serif; font-style: normal; text-align: center; line-height: 34px; margin-left: 10px; vertical-align: 6px; }
+.hd span { font: 400 34px Inter, sans-serif; color: #3c4656; }
+.kick { position: absolute; left: 150px; top: 400px; font: 700 34px Inter, sans-serif; letter-spacing: .14em; color: #1f6e46; }
+.ttl { position: absolute; left: 150px; top: 452px; width: 730px; font: 900 70px "Playfair Display", serif; line-height: 1.06; color: #14284b; }
+.ul { position: absolute; left: 150px; height: 8px; width: 170px; background: #1f6e46; transform-origin: left center; }
+.ft { position: absolute; left: 150px; top: 1400px; width: 730px; border-top: 3px solid #1f6e46; padding-top: 14px; font: 400 28px Inter, sans-serif; color: #3c4656; display: flex; justify-content: space-between; }
+.ft b { color: #14284b; font-weight: 700; }
+.shadow { filter: drop-shadow(0 26px 30px rgba(20,40,75,.22)); }
+
+.c-l1 { position: absolute; left: 150px; top: 640px; width: 700px; font: 700 60px "Playfair Display", serif; color: #3c4656; line-height: 1.1; }
+.c-l2 { position: absolute; left: 150px; top: 800px; width: 700px; font: 900 70px "Playfair Display", serif; color: #14284b; line-height: 1.06; }
+.c-q { position: absolute; left: 150px; top: 1000px; width: 720px; background: #14284b; color: #faf8f1; border-radius: 22px; padding: 30px 36px; font: 900 50px Inter, sans-serif; line-height: 1.15; }
+.c-q b { color: #7fd6a4; }
+.c-f { position: absolute; left: 150px; top: 1260px; display: flex; align-items: center; gap: 18px; font: 900 44px Inter, sans-serif; color: #1f6e46; }
+.c-f img { width: 88px; height: 88px; border-radius: 50%; border: 3px solid #14284b; }
+</style>
+  <div id="root" data-composition-id="cta" data-width="1080" data-height="1920">
+    <div class="frame"></div><div class="hd"><img class="lg" src="assets/logo.png" alt="" /><div><b>O Relator<i>✓</i></b><span>@orelatorbr</span></div></div>
+    <div class="kick">RESUMO</div>
+<div id="c-l1" class="c-l1">Inflação não tira dinheiro da sua conta.</div>
+<div id="c-l2" class="c-l2">Tira o que ele <span style="color:#1f6e46">compra</span>.</div>
+<div id="c-q" class="c-q shadow">Seu salário subiu <b>mais ou menos</b> que 4,63%? 👇</div>
+<div id="c-f" class="c-f"><img src="assets/logo.png" alt="" />Siga @orelatorbr</div>
+    <div class="ft"><span>Fonte: IBGE, IPCA out/2026</span><b>@orelatorbr</b></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#c-l1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4 }, 0.1);
+    tl.fromTo("#c-l2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4 }, 2.6);
+    tl.fromTo("#c-q", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, 4.2);
+    tl.fromTo("#c-q", { scale: 1 }, { scale: 1.03, duration: 0.5, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, 5.6);
+    tl.fromTo("#c-f", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4 }, 8.0);
+    window.__timelines["cta"] = tl;
+  </script>
+</template>

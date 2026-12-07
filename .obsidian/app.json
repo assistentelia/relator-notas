@@ -1,0 +1,7 @@
+{
+  "userIgnoreFilters": [
+    "bot-noticias/",
+    "social-media/video/.venv-whisper/",
+    "social-media/video/VoiceStudio/"
+  ]
+}

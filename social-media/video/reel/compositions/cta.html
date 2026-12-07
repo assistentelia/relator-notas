@@ -1,0 +1,34 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0a2540; overflow: hidden; font-family: Inter, sans-serif; color: #fff; }
+    .c-l1 { position: absolute; left: 140px; top: 300px; width: 780px; font: 700 80px "Playfair Display", serif; line-height: 1.08; }
+    .c-l2 { position: absolute; left: 140px; top: 490px; width: 780px; font: 700 80px "Playfair Display", serif; line-height: 1.08; color: #6fdc9d; }
+    .c-q { position: absolute; left: 140px; top: 690px; width: 760px; font: 400 50px Inter, sans-serif; line-height: 1.2; color: #d7dee6; }
+    .c-card { position: absolute; left: 140px; top: 880px; width: 740px; background: #f7f4ef; color: #0a2540; border-radius: 30px; padding: 36px 40px; }
+    .c-x { width: 96px; height: 96px; border-radius: 24px; background: #000; color: #fff; display: flex; align-items: center; justify-content: center; font: 900 60px Inter, sans-serif; }
+    .c-top { display: flex; gap: 24px; align-items: center; }
+    .c-top h3 { font: 900 44px Inter, sans-serif; line-height: 1.1; }
+    .c-top p { font: 700 36px Inter, sans-serif; color: #2ea064; }
+    .c-btn { margin-top: 28px; background: #2ea064; color: #fff; font: 900 40px Inter, sans-serif; text-align: center; padding: 20px 0; border-radius: 16px; }
+    .c-src { position: absolute; left: 140px; top: 1220px; font: 400 28px Inter, sans-serif; color: #c3cfdb; }
+  </style>
+  <div id="root" data-composition-id="cta" data-width="1080" data-height="1920">
+    <div id="c-l1" class="c-l1">Mais descanso é bom.</div>
+    <div id="c-l2" class="c-l2">Mas alguém paga a conta.</div>
+    <div id="c-q" class="c-q">Quem absorve esse custo no seu caso?</div>
+    <div id="c-card" class="c-card">
+      <div class="c-top"><div class="c-x">𝕏</div><div><h3>Análise completa no X</h3><p>@orelatorbr</p></div></div>
+      <div id="c-btn" class="c-btn">Siga @orelatorbr no X</div>
+    </div>
+    <div class="c-src">Fonte: InfoMoney · Portaria MTE 2.041 · EC 141/2026</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c-l1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.1);
+    tl.fromTo("#c-l2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 1.6);
+    tl.fromTo("#c-q", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45 }, 3.6);
+    tl.fromTo("#c-card", { opacity: 0, y: 120, rotateX: 30 }, { opacity: 1, y: 0, rotateX: 0, duration: 0.7, ease: "back.out(1.4)" }, 6.2);
+    tl.fromTo("#c-btn", { scale: 1 }, { scale: 1.05, duration: 0.5, yoyo: true, repeat: 5, ease: "sine.inOut" }, 7.6);
+    window.__timelines["cta"] = tl;
+  </script>
+</template>

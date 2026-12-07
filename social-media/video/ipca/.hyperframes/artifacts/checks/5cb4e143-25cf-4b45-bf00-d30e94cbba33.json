@@ -1,0 +1,328 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\yasmi\\OneDrive\\Área de Trabalho\\video-relator\\ipca\\compositions\\cta.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      }
+    ],
+    "filesScanned": 7
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 14.444,
+        "selector": "#troca > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 140,
+          "top": 452,
+          "right": 804.61,
+          "bottom": 625.75,
+          "width": 664.61,
+          "height": 173.75
+        },
+        "containerSelector": "#t-in > div:nth-of-type(1)",
+        "text": "Entrou o que a gente passou a comprar",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/troca.html",
+        "bbox": {
+          "x": 140,
+          "y": 452,
+          "width": 664.61,
+          "height": 173.75
+        },
+        "firstSeen": 14.235,
+        "lastSeen": 25.855,
+        "occurrences": 43,
+        "heldMs": 11620.000000000002,
+        "times": [
+          14.235,
+          14.444,
+          14.525,
+          14.816,
+          15.106,
+          15.397,
+          15.687,
+          15.978,
+          16.268,
+          16.559,
+          16.849,
+          17.14,
+          17.43,
+          17.721,
+          18.011,
+          18.302,
+          18.592,
+          18.883,
+          19.173,
+          19.464,
+          19.754,
+          20.045,
+          20.222,
+          20.335,
+          20.626,
+          20.916,
+          21.207,
+          21.497,
+          21.788,
+          22.078,
+          22.369,
+          22.659,
+          22.95,
+          23.24,
+          23.531,
+          23.821,
+          24.112,
+          24.402,
+          24.693,
+          24.983,
+          25.274,
+          25.564,
+          25.855
+        ]
+      }
+    ],
+    "duration": 52,
+    "samples": [
+      2.889,
+      8.667,
+      14.444,
+      20.222,
+      26,
+      31.778,
+      37.556,
+      43.333,
+      49.111
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.86:1; WCAG AA requires 3:1.",
+        "text": "Telefone fixo",
+        "fg": "rgb(138,143,140)",
+        "bg": "rgb(243,239,230)",
+        "ratio": 2.86,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(134,139,136)",
+        "large": true,
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/gancho.html",
+        "bbox": {
+          "x": 165.47503662109375,
+          "y": 773.9873046875,
+          "width": 701.9366455078125,
+          "height": 92.328369140625
+        },
+        "time": 2.889,
+        "times": [
+          2.889
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.86:1; WCAG AA requires 3:1.",
+        "text": "Correio",
+        "fg": "rgb(138,143,140)",
+        "bg": "rgb(243,239,230)",
+        "ratio": 2.86,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(134,139,136)",
+        "large": true,
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(4) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/gancho.html",
+        "bbox": {
+          "x": 167.84613037109375,
+          "y": 841.8862915039062,
+          "width": 701.9366455078125,
+          "height": 92.328369140625
+        },
+        "time": 2.889,
+        "times": [
+          2.889
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.89:1; WCAG AA requires 3:1.",
+        "text": "+ Tablet",
+        "fg": "rgb(46,160,100)",
+        "bg": "rgb(243,239,230)",
+        "ratio": 2.89,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(45,156,98)",
+        "large": true,
+        "selector": "#g-in1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/gancho.html",
+        "bbox": {
+          "x": 170.2172088623047,
+          "y": 909.7853393554688,
+          "width": 701.9366455078125,
+          "height": 92.328369140625
+        },
+        "time": 2.889,
+        "times": [
+          2.889
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.89:1; WCAG AA requires 3:1.",
+        "text": "+ Vacina",
+        "fg": "rgb(46,160,100)",
+        "bg": "rgb(243,239,230)",
+        "ratio": 2.89,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(45,156,98)",
+        "large": true,
+        "selector": "#g-in2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/gancho.html",
+        "bbox": {
+          "x": 172.5883026123047,
+          "y": 977.684326171875,
+          "width": 701.9366455078125,
+          "height": 92.328369140625
+        },
+        "time": 2.889,
+        "times": [
+          2.889
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      2.889,
+      14.444,
+      26,
+      37.556,
+      49.111
+    ],
+    "checked": 39,
+    "passed": 35
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 52 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 416
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

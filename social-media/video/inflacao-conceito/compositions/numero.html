@@ -1,0 +1,59 @@
+<template>
+  <style>
+#root { position: absolute; inset: 0; background: #faf8f1; overflow: hidden; font-family: Inter, sans-serif; color: #14284b; }
+.frame { position: absolute; left: 60px; top: 60px; right: 60px; bottom: 60px; border: 3px solid #14284b; }
+.hd { position: absolute; left: 150px; top: 250px; display: flex; align-items: center; gap: 22px; }
+.lg { width: 104px; height: 104px; border-radius: 50%; border: 3px solid #14284b; object-fit: cover; background: #fff; }
+.hd b { display: block; font: 700 44px "Playfair Display", serif; color: #14284b; }
+.hd b i { display: inline-block; width: 34px; height: 34px; border-radius: 50%; background: #2f9be8; color: #fff; font: 900 22px Inter, sans-serif; font-style: normal; text-align: center; line-height: 34px; margin-left: 10px; vertical-align: 6px; }
+.hd span { font: 400 34px Inter, sans-serif; color: #3c4656; }
+.kick { position: absolute; left: 150px; top: 400px; font: 700 34px Inter, sans-serif; letter-spacing: .14em; color: #1f6e46; }
+.ttl { position: absolute; left: 150px; top: 452px; width: 730px; font: 900 70px "Playfair Display", serif; line-height: 1.06; color: #14284b; }
+.ul { position: absolute; left: 150px; height: 8px; width: 170px; background: #1f6e46; transform-origin: left center; }
+.ft { position: absolute; left: 150px; top: 1400px; width: 730px; border-top: 3px solid #1f6e46; padding-top: 14px; font: 400 28px Inter, sans-serif; color: #3c4656; display: flex; justify-content: space-between; }
+.ft b { color: #14284b; font-weight: 700; }
+.shadow { filter: drop-shadow(0 26px 30px rgba(20,40,75,.22)); }
+
+.n-big { position: absolute; left: 150px; top: 700px; font: 900 190px Inter, sans-serif; color: #14284b; letter-spacing: -0.03em; }
+.n-big small { display: block; font: 700 40px Inter, sans-serif; color: #3c4656; letter-spacing: 0; }
+.n-trk { position: absolute; left: 150px; top: 1080px; width: 720px; height: 70px; background: #e8e4d8; border-radius: 14px; overflow: hidden; }
+.n-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; background: #c0392b; transform-origin: left center; }
+.n-meta { position: absolute; left: 687px; top: 1060px; width: 6px; height: 110px; background: #1f6e46; }
+.n-mlbl { position: absolute; left: 480px; top: 1180px; font: 700 34px Inter, sans-serif; color: #1f6e46; }
+.n-grid { position: absolute; left: 150px; top: 720px; width: 700px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px 0; }
+.n-pao { font-size: 92px; text-align: center; line-height: 1.15; border-radius: 20px; }
+.n-x { background: rgba(192,57,43,.18); outline: 6px solid #c0392b; }
+.n-cap { position: absolute; left: 150px; top: 1290px; font: 700 40px Inter, sans-serif; color: #14284b; }
+</style>
+  <div id="root" data-composition-id="numero" data-width="1080" data-height="1920">
+    <div class="frame"></div><div class="hd"><img class="lg" src="assets/logo.png" alt="" /><div><b>O Relator<i>✓</i></b><span>@orelatorbr</span></div></div>
+    <div class="kick">O NÚMERO</div>
+<h1 class="ttl">Os preços subiram em <span style="color:#1f6e46">12 meses</span></h1>
+<div id="n-a" class="clip" data-start="0" data-duration="8.4">
+  <div class="n-big"><span id="n-v">0,00%</span><small>IPCA acumulado até outubro/2026</small></div>
+  <div class="n-trk"><div id="n-fill" class="n-fill"></div></div>
+  <div id="n-meta" class="n-meta"></div>
+  <div id="n-mlbl" class="n-mlbl">Teto da meta: <b>4,5%</b></div>
+</div>
+<div id="n-b" class="clip" data-start="8.4" data-duration="5.1">
+  <div class="n-grid"><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao n-x" id="n-x">🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div><div class="n-pao" >🥖</div></div>
+  <div id="n-cap" class="n-cap">Quase <b style="color:#c0392b">1 a cada 20</b> pães mais caro</div>
+</div>
+    <div class="ft"><span>Fonte: IBGE, IPCA out/2026</span><b>@orelatorbr</b></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    const n = { v: 0 }; const el = document.getElementById("n-v");
+    tl.fromTo(n, { v: 0 }, { v: 4.63, duration: 1.0, ease: "power2.out", onUpdate: () => { el.textContent = n.v.toFixed(2).replace(".", ",") + "%"; } }, 1.4);
+    tl.fromTo("#n-fill", { scaleX: 0 }, { scaleX: 0.7717, duration: 1.0, ease: "power2.out" }, 1.4);
+    tl.fromTo("#n-meta", { opacity: 0, scaleY: 0 }, { opacity: 1, scaleY: 1, duration: 0.35 }, 4.8);
+    tl.fromTo("#n-mlbl", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35 }, 5.0);
+    tl.fromTo(".n-big", { scale: 1 }, { scale: 1.05, transformOrigin: "left center", duration: 0.4, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, 7.3);
+    tl.fromTo(".n-pao", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.2, stagger: 0.05, ease: "back.out(2)" }, 8.5);
+    tl.fromTo("#n-x", { outlineColor: "rgba(192,57,43,0)", backgroundColor: "rgba(192,57,43,0)" }, { outlineColor: "#c0392b", backgroundColor: "rgba(192,57,43,.18)", duration: 0.3 }, 11.6);
+    tl.fromTo("#n-x", { scale: 1 }, { scale: 1.18, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, 11.9);
+    tl.fromTo("#n-cap", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35 }, 10.9);
+    window.__timelines["numero"] = tl;
+  </script>
+</template>

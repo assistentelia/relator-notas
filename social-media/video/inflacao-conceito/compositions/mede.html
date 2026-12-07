@@ -1,0 +1,71 @@
+<template>
+  <style>
+#root { position: absolute; inset: 0; background: #faf8f1; overflow: hidden; font-family: Inter, sans-serif; color: #14284b; }
+.frame { position: absolute; left: 60px; top: 60px; right: 60px; bottom: 60px; border: 3px solid #14284b; }
+.hd { position: absolute; left: 150px; top: 250px; display: flex; align-items: center; gap: 22px; }
+.lg { width: 104px; height: 104px; border-radius: 50%; border: 3px solid #14284b; object-fit: cover; background: #fff; }
+.hd b { display: block; font: 700 44px "Playfair Display", serif; color: #14284b; }
+.hd b i { display: inline-block; width: 34px; height: 34px; border-radius: 50%; background: #2f9be8; color: #fff; font: 900 22px Inter, sans-serif; font-style: normal; text-align: center; line-height: 34px; margin-left: 10px; vertical-align: 6px; }
+.hd span { font: 400 34px Inter, sans-serif; color: #3c4656; }
+.kick { position: absolute; left: 150px; top: 400px; font: 700 34px Inter, sans-serif; letter-spacing: .14em; color: #1f6e46; }
+.ttl { position: absolute; left: 150px; top: 452px; width: 730px; font: 900 70px "Playfair Display", serif; line-height: 1.06; color: #14284b; }
+.ul { position: absolute; left: 150px; height: 8px; width: 170px; background: #1f6e46; transform-origin: left center; }
+.ft { position: absolute; left: 150px; top: 1400px; width: 730px; border-top: 3px solid #1f6e46; padding-top: 14px; font: 400 28px Inter, sans-serif; color: #3c4656; display: flex; justify-content: space-between; }
+.ft b { color: #14284b; font-weight: 700; }
+.shadow { filter: drop-shadow(0 26px 30px rgba(20,40,75,.22)); }
+
+.m-cart { position: absolute; left: 180px; top: 860px; width: 560px; height: 470px; }
+.m-it { position: absolute; font-size: 84px; line-height: 1; }
+.m-lbl { position: absolute; left: 150px; top: 1290px; width: 730px; font: 700 40px Inter, sans-serif; color: #14284b; }
+.m-lbl span { opacity: 0; }
+.m-map { position: absolute; left: 150px; top: 700px; width: 720px; height: 560px; }
+.m-ipca { position: absolute; left: 560px; top: 1180px; background: #1f6e46; color: #fff; font: 900 80px Inter, sans-serif; padding: 12px 36px; border-radius: 16px; }
+</style>
+  <div id="root" data-composition-id="mede" data-width="1080" data-height="1920">
+    <div class="frame"></div><div class="hd"><img class="lg" src="assets/logo.png" alt="" /><div><b>O Relator<i>✓</i></b><span>@orelatorbr</span></div></div>
+    <div class="kick">QUEM MEDE</div>
+<h1 class="ttl">O IBGE anota o preço de tudo, <span style="color:#1f6e46">todo mês</span></h1>
+<div id="m-a" class="clip" data-start="0" data-duration="8.1">
+  <svg class="m-cart shadow" viewBox="0 0 520 440" preserveAspectRatio="xMinYMin meet">
+    <path d="M20 40 H100 L160 300 H440 L490 110 H125" fill="none" stroke="#14284b" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="190" cy="380" r="34" fill="#14284b"/><circle cx="410" cy="380" r="34" fill="#14284b"/>
+  </svg>
+  <div id="m-i1" class="m-it" style="left:330px;top:930px">🍚</div>
+  <div id="m-i2" class="m-it" style="left:430px;top:930px">💡</div>
+  <div id="m-i3" class="m-it" style="left:530px;top:930px">🏠</div>
+  <div id="m-i4" class="m-it" style="left:630px;top:930px">⛽</div>
+  <div class="m-lbl"><span id="m-l1">Arroz · </span><span id="m-l2">Luz · </span><span id="m-l3">Aluguel · </span><span id="m-l4">Gasolina</span></div>
+</div>
+<div id="m-b" class="clip" data-start="8.1" data-duration="2.8" data-layout-ignore>
+  <svg class="m-map" viewBox="640 250 600 620" preserveAspectRatio="xMinYMid meet">
+    <path id="m-br" d="M954.8 844.9 L950.9 835.5 L957.1 827.5 L949.0 816.3 L938.0 807.1 L923.6 796.6 L918.4 797.1 L904.3 784.6 L895.2 786.3 L913.9 764.3 L929.7 748.9 L939.1 742.4 L950.9 733.7 L951.2 721.2 L944.2 712.2 L937.2 715.2 L940.0 706.3 L941.9 697.1 L941.9 688.7 L936.8 685.9 L931.6 688.4 L926.4 687.7 L924.7 681.8 L923.4 667.9 L920.8 663.3 L911.4 659.2 L905.6 662.2 L890.8 659.3 L891.7 638.9 L887.6 630.6 L892.0 627.5 L890.6 619.0 L894.5 612.5 L897.0 600.9 L893.7 591.7 L886.1 587.6 L884.5 581.8 L886.6 573.4 L859.7 572.8 L854.3 555.8 L858.4 555.6 L858.3 549.3 L855.5 545.1 L854.9 536.8 L846.8 532.5 L837.9 532.6 L832.1 528.4 L822.7 525.6 L817.2 520.2 L801.5 517.9 L786.3 505.0 L787.4 495.5 L785.7 490.0 L787.2 479.3 L768.9 481.7 L761.4 487.1 L749.2 492.8 L746.1 497.2 L738.9 497.5 L728.5 496.3 L720.5 498.7 L714.2 497.1 L715.1 475.5 L703.6 483.8 L691.2 483.5 L686.0 475.9 L676.7 475.1 L679.6 469.0 L671.8 460.4 L666.0 447.6 L669.7 445.0 L669.7 439.1 L678.2 435.0 L676.8 427.4 L680.4 422.5 L681.4 415.9 L697.4 406.3 L708.8 403.6 L710.7 401.5 L723.4 402.2 L729.7 363.7 L730.0 357.6 L727.8 349.6 L721.6 344.5 L721.7 334.3 L729.5 332.0 L732.3 333.5 L732.8 328.1 L724.6 326.7 L724.4 317.9 L751.7 318.2 L756.3 313.4 L760.2 317.8 L763.0 326.1 L765.6 324.4 L773.3 331.8 L784.2 330.9 L787.0 326.6 L797.3 323.3 L803.1 321.0 L804.8 315.1 L814.7 311.1 L814.0 308.1 L802.1 306.9 L800.2 298.1 L800.8 288.7 L794.5 285.0 L797.1 283.7 L807.5 285.5 L818.6 289.1 L822.7 285.7 L832.7 283.6 L848.4 278.3 L853.5 272.9 L851.7 269.0 L859.0 268.4 L862.2 271.6 L860.4 277.8 L865.2 279.9 L868.4 286.4 L864.5 291.4 L862.3 303.3 L865.9 310.4 L866.9 316.9 L875.5 323.5 L882.4 324.1 L883.9 321.4 L888.4 320.8 L894.7 318.3 L899.3 314.6 L907.0 315.8 L910.4 315.3 L918.0 316.4 L919.3 313.6 L917.0 310.8 L918.4 306.7 L924.0 308.0 L930.6 306.5 L938.6 309.5 L944.7 312.4 L949.1 308.6 L952.2 309.2 L954.1 313.1 L960.8 312.1 L966.2 306.8 L970.5 296.5 L978.8 283.6 L983.6 283.0 L987.1 290.8 L994.9 315.3 L1002.4 317.6 L1002.7 327.3 L992.3 338.8 L996.6 343.0 L1021.3 345.2 L1021.9 359.3 L1032.5 350.1 L1050.1 355.1 L1073.4 363.6 L1080.2 371.9 L1077.9 379.6 L1094.2 375.3 L1121.4 382.7 L1142.4 382.2 L1163.1 393.8 L1181.0 409.5 L1191.8 413.6 L1203.7 414.1 L1208.8 418.6 L1213.6 436.5 L1215.9 445.1 L1210.4 468.5 L1203.2 477.7 L1183.5 497.5 L1174.6 513.7 L1164.2 526.2 L1160.7 526.4 L1156.7 537.0 L1157.8 564.2 L1153.9 586.7 L1152.4 596.4 L1147.9 602.2 L1145.5 622.0 L1131.2 641.5 L1128.9 657.0 L1117.5 663.5 L1114.2 672.7 L1099.0 672.6 L1077.0 678.5 L1067.1 685.3 L1051.5 689.8 L1035.0 702.0 L1023.1 717.4 L1021.0 729.0 L1023.4 737.7 L1020.8 753.7 L1017.6 761.5 L1007.8 770.3 L992.3 798.8 L979.9 811.8 L970.4 819.5 L964.0 835.4 L954.8 844.9Z" fill="rgba(31,110,70,.14)" stroke="#1f6e46" stroke-width="5" stroke-linejoin="round"/>
+    <g fill="#14284b">
+      <circle class="m-dot" cx="1150" cy="560" r="11"/><circle class="m-dot" cx="1100" cy="700" r="11"/><circle class="m-dot" cx="1060" cy="770" r="11"/>
+      <circle class="m-dot" cx="1000" cy="640" r="11"/><circle class="m-dot" cx="900" cy="450" r="11"/><circle class="m-dot" cx="1120" cy="460" r="11"/>
+      <circle class="m-dot" cx="1180" cy="500" r="11"/><circle class="m-dot" cx="990" cy="760" r="11"/><circle class="m-dot" cx="960" cy="820" r="11"/>
+      <circle class="m-dot" cx="1040" cy="520" r="11"/>
+    </g>
+  </svg>
+  <div id="m-ipca" class="m-ipca">IPCA</div>
+</div>
+    <div class="ft"><span>Fonte: IBGE, IPCA out/2026</span><b>@orelatorbr</b></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo(".m-cart", { opacity: 0, x: -80 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, 0.2);
+    tl.fromTo(".m-cart", { scale: 1 }, { scale: 1.04, duration: 0.35, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, 1.3);
+    tl.fromTo(".m-cart", { rotation: 0 }, { rotation: -3, duration: 0.3, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, 3.1);
+    [5.2, 6.0, 6.5, 7.1].forEach((t, i) => {
+      const k = String(i + 1);
+      tl.fromTo("#m-i" + k, { opacity: 0, y: -260, rotation: -20 }, { opacity: 1, y: 0, rotation: 0, duration: 0.4, ease: "bounce.out" }, t - 0.15);
+      tl.fromTo("#m-l" + k, { opacity: 0 }, { opacity: 1, duration: 0.2 }, t);
+    });
+    tl.fromTo("#m-br", { strokeDasharray: 6000, strokeDashoffset: 6000 }, { strokeDashoffset: 0, duration: 1.0, ease: "power2.inOut" }, 8.1);
+    tl.fromTo(".m-dot", { opacity: 0, scale: 0, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.2, stagger: 0.08, ease: "back.out(3)" }, 8.6);
+    tl.fromTo("#m-ipca", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.5)" }, 9.7);
+    tl.fromTo("#m-ipca", { scale: 1 }, { scale: 1.08, duration: 0.3, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, 10.2);
+    
+    window.__timelines["mede"] = tl;
+  </script>
+</template>

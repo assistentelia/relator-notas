@@ -1,0 +1,677 @@
+[
+ {
+  "palavra": "Sua",
+  "inicio": 0.3,
+  "fim": 0.94
+ },
+ {
+  "palavra": "nota",
+  "inicio": 0.94,
+  "fim": 1.2
+ },
+ {
+  "palavra": "de",
+  "inicio": 1.2,
+  "fim": 1.46
+ },
+ {
+  "palavra": "R$ 100",
+  "inicio": 1.46,
+  "fim": 1.78
+ },
+ {
+  "palavra": "compra",
+  "inicio": 1.78,
+  "fim": 2.48
+ },
+ {
+  "palavra": "menos",
+  "inicio": 2.48,
+  "fim": 2.94
+ },
+ {
+  "palavra": "que",
+  "inicio": 2.94,
+  "fim": 3.18
+ },
+ {
+  "palavra": "no",
+  "inicio": 3.18,
+  "fim": 3.34
+ },
+ {
+  "palavra": "ano",
+  "inicio": 3.34,
+  "fim": 3.48
+ },
+ {
+  "palavra": "passado.",
+  "inicio": 3.48,
+  "fim": 3.86
+ },
+ {
+  "palavra": "Lembra",
+  "inicio": 4.42,
+  "fim": 4.68
+ },
+ {
+  "palavra": "do",
+  "inicio": 4.68,
+  "fim": 4.86
+ },
+ {
+  "palavra": "picolé",
+  "inicio": 4.86,
+  "fim": 5.28
+ },
+ {
+  "palavra": "de",
+  "inicio": 5.28,
+  "fim": 5.62
+ },
+ {
+  "palavra": "R$ 5",
+  "inicio": 5.62,
+  "fim": 5.92
+ },
+ {
+  "palavra": "da",
+  "inicio": 5.92,
+  "fim": 6.66
+ },
+ {
+  "palavra": "sua",
+  "inicio": 6.66,
+  "fim": 6.82
+ },
+ {
+  "palavra": "infância?",
+  "inicio": 6.82,
+  "fim": 7.3
+ },
+ {
+  "palavra": "O",
+  "inicio": 7.72,
+  "fim": 7.82
+ },
+ {
+  "palavra": "picolé",
+  "inicio": 7.82,
+  "fim": 8.14
+ },
+ {
+  "palavra": "não",
+  "inicio": 8.14,
+  "fim": 8.36
+ },
+ {
+  "palavra": "cresceu.",
+  "inicio": 8.36,
+  "fim": 8.8
+ },
+ {
+  "palavra": "O",
+  "inicio": 9.28,
+  "fim": 9.34
+ },
+ {
+  "palavra": "dinheiro",
+  "inicio": 9.34,
+  "fim": 9.66
+ },
+ {
+  "palavra": "é",
+  "inicio": 9.66,
+  "fim": 9.86
+ },
+ {
+  "palavra": "que",
+  "inicio": 9.86,
+  "fim": 9.88
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 9.88,
+  "fim": 10.16
+ },
+ {
+  "palavra": "mais",
+  "inicio": 10.16,
+  "fim": 10.38
+ },
+ {
+  "palavra": "fraco.",
+  "inicio": 10.38,
+  "fim": 10.86
+ },
+ {
+  "palavra": "Isso",
+  "inicio": 11.28,
+  "fim": 11.42
+ },
+ {
+  "palavra": "é",
+  "inicio": 11.42,
+  "fim": 11.54
+ },
+ {
+  "palavra": "inflação.",
+  "inicio": 11.54,
+  "fim": 12.14
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 12.78,
+  "fim": 12.94
+ },
+ {
+  "palavra": "mede",
+  "inicio": 12.94,
+  "fim": 13.3
+ },
+ {
+  "palavra": "isso",
+  "inicio": 13.3,
+  "fim": 13.64
+ },
+ {
+  "palavra": "é",
+  "inicio": 13.64,
+  "fim": 13.9
+ },
+ {
+  "palavra": "o",
+  "inicio": 13.9,
+  "fim": 13.96
+ },
+ {
+  "palavra": "IBGE.",
+  "inicio": 13.96,
+  "fim": 14.38
+ },
+ {
+  "palavra": "Todo",
+  "inicio": 14.78,
+  "fim": 15.02
+ },
+ {
+  "palavra": "mês",
+  "inicio": 15.02,
+  "fim": 15.38
+ },
+ {
+  "palavra": "ele",
+  "inicio": 15.38,
+  "fim": 15.76
+ },
+ {
+  "palavra": "anota",
+  "inicio": 15.76,
+  "fim": 16.16
+ },
+ {
+  "palavra": "o",
+  "inicio": 16.16,
+  "fim": 16.32
+ },
+ {
+  "palavra": "preço",
+  "inicio": 16.32,
+  "fim": 16.64
+ },
+ {
+  "palavra": "de",
+  "inicio": 16.64,
+  "fim": 16.86
+ },
+ {
+  "palavra": "tudo.",
+  "inicio": 16.86,
+  "fim": 17.14
+ },
+ {
+  "palavra": "Arroz,",
+  "inicio": 17.88,
+  "fim": 18.3
+ },
+ {
+  "palavra": "luz,",
+  "inicio": 18.72,
+  "fim": 18.86
+ },
+ {
+  "palavra": "aluguel,",
+  "inicio": 19.22,
+  "fim": 19.56
+ },
+ {
+  "palavra": "gasolina.",
+  "inicio": 19.8,
+  "fim": 20.22
+ },
+ {
+  "palavra": "essa",
+  "inicio": 20.78,
+  "fim": 20.92
+ },
+ {
+  "palavra": "lista",
+  "inicio": 20.92,
+  "fim": 21.26
+ },
+ {
+  "palavra": "tem",
+  "inicio": 21.26,
+  "fim": 21.72
+ },
+ {
+  "palavra": "nome",
+  "inicio": 21.72,
+  "fim": 22.08
+ },
+ {
+  "palavra": "IPCA.",
+  "inicio": 22.52,
+  "fim": 23.12
+ },
+ {
+  "palavra": "Em",
+  "inicio": 23.66,
+  "fim": 23.84
+ },
+ {
+  "palavra": "12",
+  "inicio": 23.84,
+  "fim": 24.16
+ },
+ {
+  "palavra": "meses",
+  "inicio": 24.16,
+  "fim": 24.62
+ },
+ {
+  "palavra": "os",
+  "inicio": 24.62,
+  "fim": 24.96
+ },
+ {
+  "palavra": "preços",
+  "inicio": 24.96,
+  "fim": 25.44
+ },
+ {
+  "palavra": "subiram",
+  "inicio": 25.44,
+  "fim": 25.94
+ },
+ {
+  "palavra": "4,63%,",
+  "inicio": 25.94,
+  "fim": 28.44
+ },
+ {
+  "palavra": "acima",
+  "inicio": 28.44,
+  "fim": 29.1
+ },
+ {
+  "palavra": "do",
+  "inicio": 29.1,
+  "fim": 29.34
+ },
+ {
+  "palavra": "teto",
+  "inicio": 29.34,
+  "fim": 29.68
+ },
+ {
+  "palavra": "da",
+  "inicio": 29.68,
+  "fim": 29.84
+ },
+ {
+  "palavra": "meta,",
+  "inicio": 29.84,
+  "fim": 30.24
+ },
+ {
+  "palavra": "que",
+  "inicio": 30.64,
+  "fim": 30.88
+ },
+ {
+  "palavra": "é",
+  "inicio": 30.88,
+  "fim": 30.96
+ },
+ {
+  "palavra": "4,5%,",
+  "inicio": 30.96,
+  "fim": 31.74
+ },
+ {
+  "palavra": "quase",
+  "inicio": 32.02,
+  "fim": 32.72
+ },
+ {
+  "palavra": "como",
+  "inicio": 32.72,
+  "fim": 33.1
+ },
+ {
+  "palavra": "se",
+  "inicio": 33.1,
+  "fim": 33.58
+ },
+ {
+  "palavra": "a",
+  "inicio": 33.58,
+  "fim": 34.06
+ },
+ {
+  "palavra": "cada",
+  "inicio": 34.06,
+  "fim": 34.28
+ },
+ {
+  "palavra": "20",
+  "inicio": 34.28,
+  "fim": 34.58
+ },
+ {
+  "palavra": "pães",
+  "inicio": 34.58,
+  "fim": 35.32
+ },
+ {
+  "palavra": "um",
+  "inicio": 35.32,
+  "fim": 35.48
+ },
+ {
+  "palavra": "ficasse",
+  "inicio": 35.48,
+  "fim": 35.92
+ },
+ {
+  "palavra": "mais",
+  "inicio": 35.92,
+  "fim": 36.22
+ },
+ {
+  "palavra": "caro.",
+  "inicio": 36.22,
+  "fim": 37.14
+ },
+ {
+  "palavra": "No",
+  "inicio": 37.24,
+  "fim": 37.42
+ },
+ {
+  "palavra": "seu",
+  "inicio": 37.42,
+  "fim": 37.68
+ },
+ {
+  "palavra": "bolso,",
+  "inicio": 37.68,
+  "fim": 38.22
+ },
+ {
+  "palavra": "se",
+  "inicio": 38.32,
+  "fim": 38.42
+ },
+ {
+  "palavra": "você",
+  "inicio": 38.42,
+  "fim": 38.7
+ },
+ {
+  "palavra": "CLT",
+  "inicio": 38.7,
+  "fim": 39.38
+ },
+ {
+  "palavra": "e",
+  "inicio": 39.38,
+  "fim": 39.64
+ },
+ {
+  "palavra": "ganha",
+  "inicio": 39.64,
+  "fim": 39.86
+ },
+ {
+  "palavra": "R$ 3",
+  "inicio": 39.86,
+  "fim": 40.26
+ },
+ {
+  "palavra": "mil,",
+  "inicio": 40.26,
+  "fim": 40.44
+ },
+ {
+  "palavra": "agora",
+  "inicio": 40.7,
+  "fim": 41.76
+ },
+ {
+  "palavra": "precisa",
+  "inicio": 41.76,
+  "fim": 42.2
+ },
+ {
+  "palavra": "de",
+  "inicio": 42.2,
+  "fim": 42.46
+ },
+ {
+  "palavra": "R$ 3.139",
+  "inicio": 42.46,
+  "fim": 44.9
+ },
+ {
+  "palavra": "para",
+  "inicio": 44.9,
+  "fim": 45.74
+ },
+ {
+  "palavra": "o",
+  "inicio": 45.74,
+  "fim": 46.06
+ },
+ {
+  "palavra": "mesmo",
+  "inicio": 46.06,
+  "fim": 46.06
+ },
+ {
+  "palavra": "carrinho.",
+  "inicio": 46.06,
+  "fim": 46.5
+ },
+ {
+  "palavra": "Se",
+  "inicio": 47.23,
+  "fim": 47.87
+ },
+ {
+  "palavra": "você",
+  "inicio": 47.87,
+  "fim": 48.15
+ },
+ {
+  "palavra": "tem",
+  "inicio": 48.15,
+  "fim": 48.39
+ },
+ {
+  "palavra": "negócio,",
+  "inicio": 48.39,
+  "fim": 48.89
+ },
+ {
+  "palavra": "luz,",
+  "inicio": 49.41,
+  "fim": 49.57
+ },
+ {
+  "palavra": "frete",
+  "inicio": 49.85,
+  "fim": 50.23
+ },
+ {
+  "palavra": "e",
+  "inicio": 50.23,
+  "fim": 50.35
+ },
+ {
+  "palavra": "matéria-prima,",
+  "inicio": 50.35,
+  "fim": 51.19
+ },
+ {
+  "palavra": "subiram,",
+  "inicio": 51.35,
+  "fim": 51.79
+ },
+ {
+  "palavra": "preço",
+  "inicio": 52.11,
+  "fim": 52.53
+ },
+ {
+  "palavra": "parado",
+  "inicio": 52.53,
+  "fim": 53.09
+ },
+ {
+  "palavra": "é",
+  "inicio": 53.09,
+  "fim": 53.15
+ },
+ {
+  "palavra": "lucro",
+  "inicio": 53.15,
+  "fim": 53.47
+ },
+ {
+  "palavra": "menor.",
+  "inicio": 53.47,
+  "fim": 53.77
+ },
+ {
+  "palavra": "Inflação",
+  "inicio": 54.39,
+  "fim": 55.03
+ },
+ {
+  "palavra": "não",
+  "inicio": 55.03,
+  "fim": 55.21
+ },
+ {
+  "palavra": "tira",
+  "inicio": 55.21,
+  "fim": 55.57
+ },
+ {
+  "palavra": "o",
+  "inicio": 55.57,
+  "fim": 55.63
+ },
+ {
+  "palavra": "dinheiro",
+  "inicio": 55.63,
+  "fim": 55.89
+ },
+ {
+  "palavra": "da",
+  "inicio": 55.89,
+  "fim": 56.11
+ },
+ {
+  "palavra": "sua",
+  "inicio": 56.11,
+  "fim": 56.29
+ },
+ {
+  "palavra": "conta,",
+  "inicio": 56.29,
+  "fim": 56.71
+ },
+ {
+  "palavra": "tira",
+  "inicio": 56.99,
+  "fim": 57.17
+ },
+ {
+  "palavra": "o",
+  "inicio": 57.17,
+  "fim": 57.25
+ },
+ {
+  "palavra": "que",
+  "inicio": 57.25,
+  "fim": 57.33
+ },
+ {
+  "palavra": "ele",
+  "inicio": 57.33,
+  "fim": 57.45
+ },
+ {
+  "palavra": "compra.",
+  "inicio": 57.45,
+  "fim": 57.93
+ },
+ {
+  "palavra": "Seu",
+  "inicio": 58.57,
+  "fim": 58.73
+ },
+ {
+  "palavra": "salário",
+  "inicio": 58.73,
+  "fim": 59.15
+ },
+ {
+  "palavra": "subiu",
+  "inicio": 59.15,
+  "fim": 59.49
+ },
+ {
+  "palavra": "mais",
+  "inicio": 59.49,
+  "fim": 59.71
+ },
+ {
+  "palavra": "ou",
+  "inicio": 59.71,
+  "fim": 59.91
+ },
+ {
+  "palavra": "menos",
+  "inicio": 59.91,
+  "fim": 60.17
+ },
+ {
+  "palavra": "que",
+  "inicio": 60.17,
+  "fim": 60.41
+ },
+ {
+  "palavra": "4,63%?",
+  "inicio": 60.41,
+  "fim": 61.49
+ },
+ {
+  "palavra": "Comenta!",
+  "inicio": 62.41,
+  "fim": 62.83
+ }
+]

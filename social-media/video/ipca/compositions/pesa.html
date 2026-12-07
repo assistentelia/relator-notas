@@ -1,0 +1,44 @@
+<template>
+  <style>
+#root { position: absolute; inset: 0; background: #070908; overflow: hidden; font-family: Inter, sans-serif; color: #e9ecea; }
+.tx { position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.05) 1.5px, transparent 2px), radial-gradient(rgba(46,160,100,.06) 3px, transparent 4px); background-size: 46px 46px, 131px 131px; background-position: 0 0, 23px 61px; }
+.hd { position: absolute; left: 140px; top: 300px; display: flex; align-items: center; gap: 18px; }
+.lg { width: 76px; height: 76px; border-radius: 50%; border: 3px solid #2ea064; object-fit: cover; }
+.hd b { display: block; font: 700 32px "Playfair Display", serif; color: #fff; }
+.hd span { font: 400 28px Inter, sans-serif; color: #2ea064; }
+.kick { position: absolute; left: 140px; top: 420px; font: 900 28px Inter, sans-serif; letter-spacing: .14em; color: #2ea064; }
+.ttl { position: absolute; left: 140px; top: 462px; width: 780px; font: 700 72px "Playfair Display", serif; line-height: 1.08; color: #fff; letter-spacing: -0.01em; }
+.ft { position: absolute; left: 140px; top: 1196px; width: 740px; border-top: 3px solid #2ea064; padding-top: 10px; font: 400 28px Inter, sans-serif; color: #b9c2bd; }
+.bar { position: absolute; left: 0; bottom: 0; height: 12px; width: 1080px; background: #2ea064; transform-origin: left center; }
+
+.p-row { position: absolute; left: 140px; width: 780px; }
+.p-row b { display: block; font: 700 38px Inter, sans-serif; color: #fff; margin-bottom: 10px; }
+.p-trk { height: 54px; background: #141b17; border-radius: 10px; position: relative; overflow: hidden; }
+.p-fill { position: absolute; left: 0; top: 0; bottom: 0; background: #2ea064; border-radius: 10px; transform-origin: left center; }
+.p-val { position: absolute; right: 0; top: 0; font: 900 44px Inter, sans-serif; color: #2ea064; }
+.p-tag { position: absolute; left: 140px; top: 1080px; background: #2ea064; color: #04140b; font: 900 38px Inter, sans-serif; padding: 14px 24px; border-radius: 12px; }
+</style>
+  <div id="root" data-composition-id="pesa" data-width="1080" data-height="1920">
+    <div class="tx"></div><div class="hd"><img class="lg" src="assets/logo.png" alt="" /><div><b>O Relator</b><span>@orelatorbr</span></div></div>
+    <div class="kick">O QUE MAIS PESA</div>
+<h1 class="ttl" style="font-size:60px">Transporte, comida e casa</h1>
+<div class="p-row" style="top:640px"><b>Transporte</b><span id="p-v1" class="p-val">22,20%</span><div class="p-trk"><div id="p-f1" class="p-fill" style="width:100%"></div></div></div>
+<div class="p-row" style="top:780px"><b>Comida e bebida</b><span id="p-v2" class="p-val">21,55%</span><div class="p-trk"><div id="p-f2" class="p-fill" style="width:97%"></div></div></div>
+<div class="p-row" style="top:920px"><b>Casa</b><span id="p-v3" class="p-val">15,03%</span><div class="p-trk"><div id="p-f3" class="p-fill" style="width:68%"></div></div></div>
+<div id="p-tag" class="p-tag">E o plano de saúde está no topo</div>
+    <div class="ft">Fonte: IBGE</div>
+    <div id="pesa-bar" class="bar"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    ["1","2","3"].forEach((k, i) => {
+      tl.fromTo("#p-f" + k, { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease: "power3.out" }, 0.4 + i * 1.6);
+      tl.fromTo("#p-v" + k, { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.8 + i * 1.6);
+    });
+    tl.fromTo("#p-tag", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(2)" }, 5.6);
+    tl.fromTo("#p-tag", { scale: 1 }, { scale: 1.04, duration: 0.6, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, 6.4);
+    tl.fromTo("#pesa-bar", { scaleX: 0 }, { scaleX: 1, duration: 9.9, ease: "none" }, 0);
+    window.__timelines["pesa"] = tl;
+  </script>
+</template>

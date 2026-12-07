@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #f7f4ef; overflow: hidden; font-family: Inter, sans-serif; color: #0a2540; }
+    .g-head { position: absolute; left: 140px; top: 300px; display: flex; align-items: center; gap: 18px; }
+    .g-logo { width: 64px; height: 64px; border-radius: 50%; background: #0a2540; color: #f7f4ef; display: flex; align-items: center; justify-content: center; font: 700 34px "Playfair Display", serif; }
+    .g-brand { font: 700 30px "Playfair Display", serif; line-height: 1.1; }
+    .g-brand span { display: block; font: 400 28px Inter, sans-serif; color: #2ea064; }
+    .g-tag { position: absolute; left: 140px; top: 420px; background: #2ea064; color: #fff; font: 900 28px Inter, sans-serif; letter-spacing: 0.12em; padding: 10px 20px; border-radius: 6px; }
+    .g-big { position: absolute; left: 140px; top: 490px; font: 900 250px "Playfair Display", serif; line-height: 1; letter-spacing: -0.04em; }
+    .g-strike { position: absolute; left: 130px; top: 640px; width: 600px; height: 26px; background: #2ea064; border-radius: 13px; transform-origin: left center; }
+    .g-title { position: absolute; left: 140px; top: 790px; width: 760px; font: 700 76px "Playfair Display", serif; line-height: 1.08; letter-spacing: -0.02em; }
+    .g-title b { color: #2ea064; }
+    .g-sub { position: absolute; left: 140px; top: 990px; width: 740px; font: 400 40px Inter, sans-serif; line-height: 1.3; color: #33485f; }
+    .g-warn { position: absolute; left: 140px; top: 1110px; background: #0a2540; color: #f7f4ef; font: 700 40px Inter, sans-serif; padding: 18px 28px; border-radius: 10px; }
+    .g-cal { position: absolute; left: 640px; top: 440px; width: 240px; height: 260px; perspective: 900px; }
+    .g-calin { width: 100%; height: 100%; background: #fff; border-radius: 22px; box-shadow: 0 30px 60px rgba(10,37,64,.25); overflow: hidden; text-align: center; }
+    .g-calhd { background: #0a2540; color: #fff; font: 900 34px Inter, sans-serif; padding: 14px 0; letter-spacing: .1em; }
+    .g-calday { font: 900 140px "Playfair Display", serif; line-height: 1.25; color: #0a2540; }
+    .g-line { position: absolute; left: 0; bottom: 0; height: 14px; width: 1080px; background: #2ea064; transform-origin: left center; }
+  </style>
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div class="g-head"><div class="g-logo">R</div><div class="g-brand">O Relator<span>@orelatorbr</span></div></div>
+    <div class="g-tag">TRABALHO · ECONOMIA</div>
+    <div id="g-big" class="g-big">6x1</div>
+    <div id="g-strike" class="g-strike"></div>
+    <div id="g-cal" class="g-cal"><div id="g-calin" class="g-calin"><div class="g-calhd">DEZ</div><div class="g-calday">16</div></div></div>
+    <h1 id="g-title" class="g-title">A escala 6x1 <b>acaba em 16 de dezembro</b></h1>
+    <p id="g-sub" class="g-sub">Mais descanso, mesmo salário…</p>
+    <div id="g-warn" class="g-warn">…mas a conta não fecha sozinha.</div>
+    <div id="g-line" class="g-line"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-strike", { scaleX: 0.02 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 0.25);
+    tl.fromTo("#g-calin", { rotateY: -22, rotateX: 8 }, { rotateY: -8, rotateX: 4, duration: 5.5, ease: "sine.inOut" }, 0);
+    tl.fromTo("#g-big", { scale: 1 }, { scale: 1.06, transformOrigin: "left center", duration: 5.8, ease: "none" }, 0);
+    tl.fromTo("#g-warn", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.6)" }, 2.6);
+    tl.fromTo("#g-title", { scale: 1 }, { scale: 1.03, transformOrigin: "left top", duration: 1.5, ease: "sine.inOut" }, 4.2);
+    tl.fromTo("#g-line", { scaleX: 0 }, { scaleX: 1, duration: 5.9, ease: "none" }, 0);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

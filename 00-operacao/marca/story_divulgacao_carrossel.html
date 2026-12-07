@@ -1,0 +1,460 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #111; }
+
+.story-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 20px 12px;
+  background: #0e0e0e;
+  border-radius: 16px;
+}
+
+.story-label {
+  font-family: system-ui, sans-serif;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.35);
+  text-align: center;
+}
+
+.phone-frame {
+  width: 280px;
+  height: 498px;
+  border-radius: 36px;
+  border: 2px solid rgba(255,255,255,0.12);
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 40px 80px rgba(0,0,0,0.6);
+}
+
+/* ── STORY 1 — HOOK dark navy ── */
+.story-1 {
+  width: 100%; height: 100%;
+  background: #0d1b2a;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px 22px;
+  font-family: system-ui, sans-serif;
+}
+
+.s1-orb-tl {
+  position: absolute;
+  top: -50px; left: -50px;
+  width: 180px; height: 180px;
+  border-radius: 50%;
+  background: #1a3a5c;
+  opacity: 0.6;
+}
+.s1-orb-br {
+  position: absolute;
+  bottom: -60px; right: -40px;
+  width: 200px; height: 200px;
+  border-radius: 50%;
+  background: #162a40;
+  opacity: 0.5;
+}
+.s1-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(107,156,200,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(107,156,200,0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.s1-top { position: relative; z-index: 2; }
+.s1-tag {
+  display: inline-block;
+  font-size: 9px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #6B9CC8;
+  border: 1px solid rgba(107,156,200,0.3);
+  border-radius: 20px;
+  padding: 3px 10px;
+  margin-bottom: 14px;
+}
+.s1-eyebrow {
+  font-size: 10px;
+  color: rgba(244,235,220,0.4);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.s1-headline {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  color: #F4EBDC;
+  line-height: 1.25;
+  font-weight: 700;
+}
+.s1-headline em { font-style: italic; color: #6B9CC8; }
+.s1-line { width: 36px; height: 1px; background: #6B9CC8; margin: 14px 0; opacity: 0.7; }
+.s1-sub {
+  font-size: 12px;
+  color: rgba(244,235,220,0.6);
+  line-height: 1.6;
+}
+
+.s1-mid {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.s1-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(244,235,220,0.05);
+  border: 1px solid rgba(244,235,220,0.1);
+  border-radius: 8px;
+  padding: 9px 12px;
+}
+.s1-pill-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.s1-pill-dot.bad { background: #e07070; }
+.s1-pill-dot.good { background: #6BC88B; }
+.s1-pill-text { font-size: 11.5px; color: rgba(244,235,220,0.85); line-height: 1.4; }
+.s1-pill-text strong { color: #F4EBDC; font-weight: 500; }
+
+.s1-bottom { position: relative; z-index: 2; }
+.s1-cta-box {
+  background: rgba(107,156,200,0.12);
+  border: 1px solid rgba(107,156,200,0.25);
+  border-radius: 10px;
+  padding: 10px 14px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.s1-cta-text {
+  font-size: 11px;
+  color: #6B9CC8;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.s1-swipe {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 10px;
+  color: rgba(244,235,220,0.3);
+  letter-spacing: 1px;
+}
+.s1-swipe-arrow { font-size: 12px; color: rgba(244,235,220,0.3); }
+
+/* ── NAV BELOW ── */
+.nav-row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  font-family: system-ui, sans-serif;
+}
+.nav-btn {
+  background: rgba(244,235,220,0.08);
+  border: 1px solid rgba(244,235,220,0.15);
+  color: rgba(244,235,220,0.7);
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+  font-family: system-ui, sans-serif;
+}
+.nav-btn:hover { background: rgba(244,235,220,0.14); color: #F4EBDC; }
+.nav-btn:disabled { opacity: 0.25; cursor: default; }
+.nav-dot-row { display: flex; gap: 5px; }
+.nav-dot { width: 5px; height: 5px; border-radius: 50%; background: rgba(255,255,255,0.2); transition: all 0.2s; cursor: pointer; }
+.nav-dot.active { background: #F4EBDC; width: 16px; border-radius: 3px; }
+
+/* copy box */
+.copy-section {
+  width: 100%;
+  max-width: 280px;
+  background: rgba(244,235,220,0.04);
+  border: 1px solid rgba(244,235,220,0.1);
+  border-radius: 12px;
+  padding: 14px 16px;
+  font-family: system-ui, sans-serif;
+}
+.copy-label {
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.3);
+  margin-bottom: 8px;
+}
+.copy-text {
+  font-size: 12px;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.6;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+.copy-btn-small {
+  width: 100%;
+  padding: 7px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: transparent;
+  color: rgba(255,255,255,0.6);
+  font-size: 11px;
+  cursor: pointer;
+  font-family: system-ui, sans-serif;
+  transition: all 0.15s;
+}
+.copy-btn-small:hover { background: rgba(255,255,255,0.07); color: #fff; }
+
+/* STORY 2 - parchment */
+.story-2 {
+  width: 100%; height: 100%;
+  background: #F0E8D8;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px 22px;
+  font-family: system-ui, sans-serif;
+}
+.s2-wave {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 120px;
+  background: #283953;
+  border-radius: 0 0 60% 60% / 0 0 40px 40px;
+}
+.s2-wave-inner {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 100px;
+  background: #1e2f42;
+  border-radius: 0 0 55% 55% / 0 0 30px 30px;
+}
+.s2-top { position: relative; z-index: 2; }
+.s2-logo-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+.s2-logo-dot { width: 8px; height: 8px; border-radius: 50%; background: #F4EBDC; }
+.s2-logo-text { font-size: 10px; color: rgba(244,235,220,0.7); letter-spacing: 2px; text-transform: uppercase; }
+
+.s2-mid { position: relative; z-index: 2; text-align: center; padding: 0 8px; }
+.s2-eyebrow { font-size: 10px; color: rgba(40,57,83,0.5); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px; }
+.s2-headline { font-family: Georgia, serif; font-size: 22px; color: #283953; font-weight: 700; line-height: 1.3; margin-bottom: 10px; }
+.s2-headline em { font-style: italic; color: #6B9CC8; }
+.s2-divider { width: 30px; height: 1px; background: #6B9CC8; margin: 12px auto; opacity: 0.6; }
+.s2-body { font-size: 12px; color: rgba(40,57,83,0.65); line-height: 1.65; }
+
+.s2-bottom { position: relative; z-index: 2; }
+.s2-card {
+  background: #283953;
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+}
+.s2-card-text { font-size: 11.5px; color: rgba(244,235,220,0.9); line-height: 1.55; text-align: center; }
+.s2-card-text strong { color: #F4EBDC; }
+.s2-handle { font-size: 9px; color: rgba(40,57,83,0.35); letter-spacing: 1.5px; text-align: center; text-transform: uppercase; }
+
+/* STORY 3 — escuro comparativo */
+.story-3 {
+  width: 100%; height: 100%;
+  background: #111c27;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px 20px;
+  font-family: system-ui, sans-serif;
+}
+.s3-accent-line {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #6B9CC8, transparent);
+  opacity: 0.6;
+}
+.s3-tag { font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase; color: #6B9CC8; margin-bottom: 14px; position: relative; z-index: 2; }
+.s3-headline { font-family: Georgia, serif; font-size: 19px; color: #F4EBDC; font-weight: 700; line-height: 1.3; margin-bottom: 6px; position: relative; z-index: 2; }
+.s3-sub { font-size: 11px; color: rgba(244,235,220,0.45); line-height: 1.5; margin-bottom: 18px; position: relative; z-index: 2; }
+.s3-versus { display: flex; gap: 8px; margin-bottom: 16px; position: relative; z-index: 2; }
+.s3-col { flex: 1; border-radius: 10px; padding: 12px 10px; }
+.s3-col.bad { background: rgba(224,112,112,0.08); border: 1px solid rgba(224,112,112,0.2); }
+.s3-col.good { background: rgba(107,156,200,0.1); border: 1px solid rgba(107,156,200,0.25); }
+.s3-col-name { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px; }
+.s3-col.bad .s3-col-name { color: #e07070; }
+.s3-col.good .s3-col-name { color: #6B9CC8; }
+.s3-col-item { font-size: 11px; color: rgba(244,235,220,0.75); line-height: 1.5; margin-bottom: 5px; }
+.s3-col-item::before { content: '— '; }
+.s3-col.good .s3-col-item { color: rgba(244,235,220,0.9); }
+.s3-bottom { position: relative; z-index: 2; }
+.s3-cta { background: rgba(244,235,220,0.06); border: 1px solid rgba(244,235,220,0.12); border-radius: 10px; padding: 10px 14px; text-align: center; margin-bottom: 8px; }
+.s3-cta-text { font-size: 11px; color: rgba(244,235,220,0.8); line-height: 1.55; }
+.s3-handle { font-size: 9px; color: rgba(255,255,255,0.2); letter-spacing: 1.5px; text-align: center; text-transform: uppercase; }
+</style>
+
+<div class="story-stage">
+  <h2 style="position:absolute;width:1px;height:1px;overflow:hidden">Story de divulgação do carrossel Claude vs ChatGPT — 3 variações</h2>
+
+  <div class="story-label">✦ story de divulgação · 3 variações · 9:16</div>
+
+  <div class="phone-frame" id="phoneFrame">
+    <!-- STORY 1 ativo por padrão -->
+    <div class="story-1" id="s1">
+      <div class="s1-grid"></div>
+      <div class="s1-orb-tl"></div>
+      <div class="s1-orb-br"></div>
+
+      <div class="s1-top">
+        <div class="s1-tag">✦ ia gratuita</div>
+        <div class="s1-eyebrow">você sabia que</div>
+        <div class="s1-headline">O ChatGPT grátis está <em>travando</em> seus estudos.</div>
+        <div class="s1-line"></div>
+        <div class="s1-sub">Tem uma IA 100% gratuita que faz muito mais — e quase ninguém conhece. Arrasta o carrossel. ↓</div>
+      </div>
+
+      <div class="s1-mid">
+        <div class="s1-pill">
+          <div class="s1-pill-dot bad"></div>
+          <div class="s1-pill-text"><strong>ChatGPT grátis:</strong> trava em 10 mensagens, sem PDF</div>
+        </div>
+        <div class="s1-pill">
+          <div class="s1-pill-dot good"></div>
+          <div class="s1-pill-text"><strong>Claude grátis:</strong> lê seu PDF completo, sem cartão</div>
+        </div>
+      </div>
+
+      <div class="s1-bottom">
+        <div class="s1-cta-box">
+          <div class="s1-cta-text">↓ arrasta para ver o carrossel</div>
+        </div>
+        <div class="s1-swipe">
+          <div class="s1-swipe-arrow">↑</div>
+          <span>ver mais</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- STORY 2 parchment -->
+    <div class="story-2" id="s2" style="display:none">
+      <div class="s2-wave"></div>
+      <div class="s2-wave-inner"></div>
+
+      <div class="s2-top">
+        <div class="s2-logo-area">
+          <div class="s2-logo-dot"></div>
+          <div class="s2-logo-text">ia gratuita · guia</div>
+        </div>
+      </div>
+
+      <div class="s2-mid">
+        <div class="s2-eyebrow">novo carrossel</div>
+        <div class="s2-headline">Você está dormindo menos por causa da <em>IA errada.</em></div>
+        <div class="s2-divider"></div>
+        <div class="s2-body">Fiz um comparativo completo: Claude grátis x ChatGPT grátis. O resultado vai te surpreender — e vai te dar 3h de sono de volta por semana.</div>
+      </div>
+
+      <div class="s2-bottom">
+        <div class="s2-card">
+          <div class="s2-card-text">↓ <strong>arrasta</strong> pra ver os 8 slides do carrossel.<br>Salva antes de fechar.</div>
+        </div>
+        <div class="s2-handle">ia 100% gratuita · sem cartão de crédito</div>
+      </div>
+    </div>
+
+    <!-- STORY 3 comparativo -->
+    <div class="story-3" id="s3" style="display:none">
+      <div class="s3-accent-line"></div>
+
+      <div class="s3-tag">✦ spoiler do carrossel</div>
+      <div class="s3-headline">O que o seu ChatGPT grátis<br>não te dá.</div>
+      <div class="s3-sub">Vê o comparativo antes de fechar ↓</div>
+
+      <div class="s3-versus">
+        <div class="s3-col bad">
+          <div class="s3-col-name">ChatGPT</div>
+          <div class="s3-col-item">Limite de msgs</div>
+          <div class="s3-col-item">PDF bloqueado</div>
+          <div class="s3-col-item">Contexto cai</div>
+          <div class="s3-col-item">R$100/mês pra mais</div>
+        </div>
+        <div class="s3-col good">
+          <div class="s3-col-name">Claude</div>
+          <div class="s3-col-item">Sem limite rígido</div>
+          <div class="s3-col-item">PDF grátis</div>
+          <div class="s3-col-item">200k contexto</div>
+          <div class="s3-col-item">R$0,00 · sem cartão</div>
+        </div>
+      </div>
+
+      <div class="s3-bottom">
+        <div class="s3-cta">
+          <div class="s3-cta-text">↓ arrasta e vê o carrossel completo com os 8 slides. Salva esse — você vai precisar.</div>
+        </div>
+        <div class="s3-handle">ia gratuita · sem truque</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="nav-dot-row" id="dotsRow">
+    <div class="nav-dot active" onclick="goStory(0)"></div>
+    <div class="nav-dot" onclick="goStory(1)"></div>
+    <div class="nav-dot" onclick="goStory(2)"></div>
+  </div>
+
+  <div class="nav-row">
+    <button class="nav-btn" id="prevBtn" onclick="goStory(cur-1)" disabled>← anterior</button>
+    <span style="font-size:11px;color:rgba(255,255,255,0.3);font-family:system-ui;letter-spacing:1px" id="storyNum">1 / 3</span>
+    <button class="nav-btn" id="nextBtn" onclick="goStory(cur+1)">próximo →</button>
+  </div>
+
+  <div class="copy-section">
+    <div class="copy-label">✦ legenda do story</div>
+    <div class="copy-text" id="legendaText">"oi gente, fiz um carrossel completo comparando o ChatGPT grátis com o Claude grátis e o resultado vai te salvar. arrasta ↓ salva antes de fechar 🫶"</div>
+    <button class="copy-btn-small" onclick="copyLegenda()">copiar legenda ↗</button>
+  </div>
+</div>
+
+<script>
+let cur = 0;
+const stories = ['s1','s2','s3'];
+const legendas = [
+  '"oi gente, fiz um carrossel completo comparando o ChatGPT grátis com o Claude grátis e o resultado vai te salvar. arrasta ↓ salva antes de fechar 🫶"',
+  '"você tá dormindo menos por causa da IA errada e eu precisava te contar. 8 slides, 100% grátis, sem cartão. vai lá. ↓"',
+  '"esse spoiler aqui é só o começo — o carrossel completo tá no feed. salva que você vai precisar quando o prazo apertar 🧠"'
+];
+
+function goStory(n) {
+  n = Math.max(0, Math.min(2, n));
+  document.getElementById(stories[cur]).style.display = 'none';
+  cur = n;
+  document.getElementById(stories[cur]).style.display = 'flex';
+  document.querySelectorAll('.nav-dot').forEach((d,i) => d.classList.toggle('active', i===cur));
+  document.getElementById('storyNum').textContent = (cur+1) + ' / 3';
+  document.getElementById('prevBtn').disabled = cur === 0;
+  document.getElementById('nextBtn').disabled = cur === 2;
+  document.getElementById('legendaText').textContent = legendas[cur];
+}
+
+function copyLegenda() {
+  navigator.clipboard.writeText(legendas[cur]).then(() => {
+    const btn = document.querySelector('.copy-btn-small');
+    btn.textContent = 'copiado ✓';
+    setTimeout(() => btn.textContent = 'copiar legenda ↗', 2000);
+  });
+}
+</script>

@@ -1,0 +1,63 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Carrossel nova cesta do IPCA</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,700&family=Inter:wght@400;600;700;900&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#faf8f1}
+.t{position:relative;width:1080px;height:1350px;background:#faf8f1;color:#14284b;font-family:Inter,sans-serif;overflow:hidden}
+.fr{position:absolute;inset:40px;border:2px solid #14284b}
+.hd{position:absolute;left:98px;right:98px;top:98px;display:flex;align-items:center;gap:18px}
+.hd img{width:90px;height:90px;border-radius:50%;border:2px solid #14284b}
+.hd b{font:700 35px "Source Serif 4",serif;display:flex;align-items:center;gap:10px}
+.hd span{font-size:26px;color:#3c4656}.hd em{margin-left:auto;font:600 25px Inter;color:#3c4656}
+.c{position:absolute;left:98px;right:98px;top:215px;bottom:165px;display:flex;flex-direction:column;justify-content:center}
+.k{font:700 26px Inter;letter-spacing:.1em;color:#1f6e46;margin-bottom:18px}
+h1{font:700 76px/1.08 "Source Serif 4",serif;letter-spacing:-.01em;text-wrap:balance}
+h1.g{font-size:92px}
+.u{width:120px;height:6px;background:#1f6e46;margin:26px 0}
+p{font-size:34px;line-height:1.42;color:#22304a}
+.n{font-size:25px;color:#3c4656;margin-top:18px}
+svg{display:block;width:884px;margin-top:26px;overflow:visible}
+svg text{font-family:Inter,sans-serif}
+.card{background:#fff;border:2px solid #d9d5c6;border-left:10px solid #1f6e46;border-radius:16px;padding:28px 34px;margin-top:24px}
+.card b.h{display:block;font:700 29px Inter;color:#1f6e46;margin-bottom:10px}
+.card p{font-size:32px}
+.ft{position:absolute;left:98px;right:98px;bottom:98px;border-top:3px solid #1f6e46;padding-top:22px;display:flex;justify-content:space-between;font-size:22px;color:#3c4656}
+.ft b{color:#14284b}
+</style></head><body><script>
+const N='#14284b',G='#1f6e46',I='#3c4656';
+const P={g:['#2f8f5f','#1f6e46','#7cc79e','#124a2e'],n:['#2d4c82','#14284b','#7f9ac8','#0b1830'],c:['#cfcab9','#b5af9b','#e6e2d5','#938d79']};
+let id=0;
+// bloco 3D: frente com degradê, topo claro e lateral escura
+const box=(x,y,w,h,c,d=22)=>{const[a,b,t,s]=P[c],k='q'+id++;return `<defs><linearGradient id="${k}" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><path d="M${x} ${y}l${d} ${-d*.65}h${w}l${-d} ${d*.65}z" fill="${t}"/><path d="M${x+w} ${y}l${d} ${-d*.65}v${h}l${-d} ${d*.65}z" fill="${s}"/><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="url(#${k})"/>`};
+const tx=(x,y,s,t,o='')=>`<text x="${x}" y="${y}" font-size="${s}" ${o}>${t}</text>`;
+const W='font-weight="900"',M='text-anchor="middle"',R='text-anchor="end"';
+const at=(x,y,s,g)=>`<g transform="translate(${x} ${y}) scale(${s})">${g}</g>`;
+const carteira=`<rect x="8" y="10" width="190" height="122" rx="16" fill="#0b1830" opacity=".25"/><rect width="190" height="122" rx="16" fill="#fff" stroke="${N}" stroke-width="4"/><path d="M2 16Q2 2 16 2H174Q188 2 188 16V36H2z" fill="${G}"/><path d="M34 54h20v16h16v20H54v16H34V90H18V70h16z" fill="#c0392b"/><path d="M90 62h78M90 82h78M90 102h46" stroke="${N}" stroke-width="7" stroke-linecap="round"/>`;
+const bomba=`<rect x="0" y="134" width="106" height="14" rx="4" fill="${N}"/><rect x="10" y="0" width="86" height="136" rx="12" fill="#c0392b"/><rect x="82" y="4" width="14" height="130" rx="6" fill="#8f2a1f"/><rect x="24" y="16" width="50" height="38" rx="6" fill="#fff"/><path d="M96 70h14q10 0 10 12v24q0 12 10 12t10-12V48l-20-22" fill="none" stroke="${N}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>`;
+const casa=`<rect x="20" y="58" width="112" height="84" fill="#e9c98a"/><rect x="112" y="58" width="20" height="84" fill="#c9a35c"/><path d="M0 66L76 2l76 64z" fill="${N}"/><rect x="60" y="88" width="34" height="54" rx="3" fill="${G}"/>`;
+const cel=`<rect width="64" height="108" rx="12" fill="${N}"/><rect x="6" y="12" width="52" height="80" rx="4" fill="#dfeaf7"/><path d="M24 36v32l26-16z" fill="#c0392b"/>`;
+const carro=`<path d="M6 62q0-16 18-18l16-24q4-8 16-8h30q10 0 16 8l14 24q16 2 16 18v12H6z" fill="${G}"/><path d="M46 24h20v20H34zM74 24h18l12 20H74z" fill="#dfeaf7"/><circle cx="34" cy="76" r="14" fill="${N}"/><circle cx="102" cy="76" r="14" fill="${N}"/>`;
+const tv=`<path d="M38 2l20 20L78 2" fill="none" stroke="${N}" stroke-width="6" stroke-linecap="round"/><rect y="20" width="116" height="74" rx="10" fill="#8a8574"/><rect x="10" y="30" width="80" height="54" rx="6" fill="#e6e2d5"/><circle cx="102" cy="44" r="5" fill="${N}"/><circle cx="102" cy="62" r="5" fill="${N}"/>`;
+const grupo=(y,nome,a,b,va,vb,c)=>tx(0,y,32,nome,`font-weight="700" fill="${N}"`)+box(0,y+30,va*105,36,'c',14)+tx(va*105+32,y+60,32,'R$ '+a,`font-weight="600" fill="${I}"`)+box(0,y+88,vb*105,44,c,14)+tx(vb*105+32,y+124,40,'R$ '+b,`${W} fill="${c=='g'?G:N}"`);
+const linha=(y,ic,nome,a,b,up)=>`<path d="M0 ${y+150}H884" stroke="#d9d5c6" stroke-width="2"/>`+ic+tx(170,y+60,34,nome,`font-weight="700" fill="${N}"`)+tx(170,y+110,32,'R$ '+a,`fill="${I}"`)+tx(304,y+110,32,'→',`fill="${I}"`)+tx(884,y+96,62,'R$ '+b,`${W} ${R} fill="${up?G:'#c0392b'}"`)+`<path d="${up?`M572 ${y+92}h36l-18-32z`:`M572 ${y+62}h36l-18 32z`}" fill="${up?G:'#c0392b'}"/>`;
+const T=[
+[`<div class="k">INFLAÇÃO</div><h1 class="g">PLANO DE SAÚDE é o novo nº 1 da inflação</h1><div class="u"></div><p>Antes, era o <b>5º</b> da lista.<br>Arraste e entenda em 1 minuto →</p>`,
+ `<svg viewBox="0 0 884 420">${box(40,270,250,150,'n')}${box(312,180,250,240,'g')}${box(584,320,250,100,'n')}${at(345,34,1,carteira)}${at(110,112,.98,bomba)}${at(646,177,.94,casa)}${tx(437,330,110,'1º',`${W} ${M} fill="#fff"`)}${tx(165,372,76,'2º',`${W} ${M} fill="#fff"`)}${tx(709,396,62,'3º',`${W} ${M} fill="#fff"`)}</svg>`],
+[`<div class="k">O QUE É PESO</div><h1>O IPCA é um carrinho de compras</h1><div class="u"></div><p>O IBGE mede o preço do carrinho todo mês. O que <b>ocupa mais espaço</b> mexe mais na inflação.</p>`,
+ `<svg viewBox="0 0 884 450">${at(262,30,1.45,carteira)}${at(548,60,1.1,bomba)}${at(190,108,.0,casa)}${at(700,130,.62,casa)}<path d="M60 80h74l70 260h560" fill="none" stroke="${N}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path d="M164 205H828l-48 135H200z" fill="#e8eef6" stroke="${N}" stroke-width="10" stroke-linejoin="round"/><path d="M182 250H812M192 295H797M300 208l14 130M430 208l6 130M560 208l-4 130M690 208l-14 130" stroke="${N}" stroke-width="5" opacity=".55"/><circle cx="290" cy="376" r="34" fill="${N}"/><circle cx="290" cy="376" r="12" fill="#faf8f1"/><circle cx="690" cy="376" r="34" fill="${N}"/><circle cx="690" cy="376" r="12" fill="#faf8f1"/></svg>`],
+[`<div class="k">ANTES E DEPOIS</div><h1>De cada R$ 100 do carrinho</h1>`,
+ `<svg viewBox="0 0 884 620"><rect y="0" width="30" height="30" fill="#b5af9b"/>${tx(44,25,27,'Pesquisa de 2017-18',`fill="${I}"`)}<rect x="400" width="30" height="30" fill="${G}"/><rect x="434" width="30" height="30" fill="${N}"/>${tx(478,25,27,'Pesquisa de 2024-25',`fill="${I}"`)}${grupo(95,'Plano de saúde','3,63','5,95',3.6284,5.9534,'g')}${grupo(285,'Gasolina','5,08','4,97',5.0779,4.9677,'n')}${grupo(475,'Aluguel','3,85','4,64',3.8489,4.6373,'n')}</svg><p class="n">Média das famílias. Pesos nas datas das duas pesquisas do IBGE.</p>`],
+[`<div class="k">A CONTA</div><h1>E se o plano subir 10%?</h1><div class="u"></div><p>Só esse aumento já empurra a inflação:</p>`,
+ `<svg viewBox="0 0 884 510">${box(120,266,220,174,'c',34)}${box(520,154,220,286,'g',34)}${tx(247,222,74,'+0,36',`${W} ${M} fill="${I}"`)}${tx(647,110,92,'+0,60',`${W} ${M} fill="${G}"`)}<path d="M40 440H850" stroke="${N}" stroke-width="4"/>${tx(230,488,32,'Lista antiga',`font-weight="700" ${M} fill="${I}"`)}${tx(630,488,32,'Lista nova',`font-weight="700" ${M} fill="${N}"`)}</svg><p class="n">Em pontos percentuais. Exemplo do Relator com os pesos do IBGE, se os outros preços ficarem parados.</p>`],
+[`<div class="k">O RETRATO DA SUA VIDA</div><h1>Seus hábitos mudaram.<br>A lista também</h1><div class="u"></div><p>De cada R$ 100 do carrinho:</p>`,
+ `<svg viewBox="0 0 884 480">${linha(0,at(36,22,1,cel),'Streaming','0,08','0,49',1)}${linha(160,at(2,192,1,carro),'Carro por aplicativo','0,21','0,99',1)}${linha(320,at(8,350,1,tv),'TV por assinatura','0,43','0,08',0)}</svg><p class="n">Pesquisa de 2017-18 → pesquisa de 2024-25.</p>`],
+[`<div class="k">E DAÍ?</div><div style="display:flex;justify-content:space-between;align-items:center"><h1>No seu bolso</h1><svg viewBox="0 0 200 150" style="width:190px;margin:0"><rect x="34" y="4" width="120" height="70" rx="6" fill="#7cc79e" transform="rotate(-6 94 40)"/><rect x="50" y="10" width="120" height="70" rx="6" fill="#2f8f5f" transform="rotate(5 110 45)"/><rect x="14" y="46" width="172" height="102" rx="16" fill="#0b1830"/><rect x="6" y="40" width="172" height="102" rx="16" fill="#2d4c82"/><rect x="118" y="72" width="76" height="40" rx="18" fill="${N}"/><circle cx="142" cy="92" r="9" fill="#f2d36b"/></svg></div><div class="u"></div>`,
+ `<div class="card" style="margin-top:0"><b class="h">COMO CLT</b><p>A lista nova <b>não aumenta</b> a sua mensalidade. Mas, se o plano subir, a inflação <b>sente mais</b>.</p></div><div class="card"><b class="h">COMO DONO DE NEGÓCIO/PJ</b><p>Tem contrato corrigido pelo IPCA? O reajuste vai <b>seguir a lista nova</b>.</p></div>`],
+[`<div class="k">QUANDO VALE</div><h1>Começa no IPCA de janeiro de 2027</h1><div class="u"></div><p>O resultado sai em <b>fevereiro</b>. Até lá, vale a lista atual.</p>`,
+ `<svg viewBox="0 0 884 440"><rect x="262" y="56" width="380" height="370" rx="26" fill="${N}" opacity=".18"/><rect x="246" y="40" width="380" height="370" rx="26" fill="#fff" stroke="${N}" stroke-width="5"/><path d="M248 66q0-24 24-24H600q24 0 24 24v78H248z" fill="${G}"/><rect x="326" y="8" width="20" height="66" rx="10" fill="${N}"/><rect x="526" y="8" width="20" height="66" rx="10" fill="${N}"/>${tx(436,120,52,'JANEIRO',`${W} ${M} fill="#fff" letter-spacing="3"`)}${tx(436,318,118,'2027',`${W} ${M} fill="${N}"`)}</svg>`],
+[`<div class="k">SUA VEZ</div><h1 class="g">O que mais pesa na sua casa?</h1><div class="u"></div><p>Responda nos comentários:</p>`,
+ `<svg viewBox="0 0 884 400">${[0,1,2].map(i=>`<rect x="${i*304+6}" y="18" width="276" height="330" rx="22" fill="${N}" opacity=".12"/><rect x="${i*304}" y="10" width="276" height="330" rx="22" fill="#fff" stroke="${N}" stroke-width="4"/>`).join('')}${at(43,74,1,carteira)}${at(376,60,1,bomba)}${at(670,64,1,casa)}${['Plano','Gasolina','Aluguel'].map((s,i)=>tx(i*304+138,292,42,s,`${W} ${M} fill="${N}"`)).join('')}</svg>`]];
+const selo=`<svg viewBox="0 0 24 24" style="width:30px;margin:0"><path fill="#2f9be8" d="M12 1l2.6 2 3.3-.3 1.2 3.1 2.8 1.7-.8 3.2 .8 3.2-2.8 1.7-1.2 3.1-3.3-.3L12 21l-2.6-2.6-3.3.3-1.2-3.1-2.8-1.7.8-3.2-.8-3.2 2.8-1.7L6.1 2.700l3.3.3z"/><path d="M7.500 11l3 3 6-6" fill="none" stroke="#fff" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const so=+new URLSearchParams(location.search).get('n');
+T.forEach(([a,b],i)=>{if(so&&so!==i+1)return;document.write(`<div class="t"><div class="fr"></div><div class="hd"><img src="logo.png"><div><b>O Relator ${selo}</b><span>@orelatorbr</span></div><em>${i+1}/8</em></div><div class="c">${a}${b}</div><div class="ft"><span>Fonte: IBGE, pesos do IPCA (30/11/2026)</span><b>@orelatorbr</b></div></div>`)});
+</script></body></html>

@@ -1,0 +1,49 @@
+<template>
+  <style>
+#root { position: absolute; inset: 0; background: #faf8f1; overflow: hidden; font-family: Inter, sans-serif; color: #14284b; }
+.frame { position: absolute; left: 60px; top: 60px; right: 60px; bottom: 60px; border: 3px solid #14284b; }
+.hd { position: absolute; left: 150px; top: 250px; display: flex; align-items: center; gap: 22px; }
+.lg { width: 104px; height: 104px; border-radius: 50%; border: 3px solid #14284b; object-fit: cover; background: #fff; }
+.hd b { display: block; font: 700 44px "Playfair Display", serif; color: #14284b; }
+.hd b i { display: inline-block; width: 34px; height: 34px; border-radius: 50%; background: #2f9be8; color: #fff; font: 900 22px Inter, sans-serif; font-style: normal; text-align: center; line-height: 34px; margin-left: 10px; vertical-align: 6px; }
+.hd span { font: 400 34px Inter, sans-serif; color: #3c4656; }
+.kick { position: absolute; left: 150px; top: 400px; font: 700 34px Inter, sans-serif; letter-spacing: .14em; color: #1f6e46; }
+.ttl { position: absolute; left: 150px; top: 452px; width: 730px; font: 900 70px "Playfair Display", serif; line-height: 1.06; color: #14284b; }
+.ul { position: absolute; left: 150px; height: 8px; width: 170px; background: #1f6e46; transform-origin: left center; }
+.ft { position: absolute; left: 150px; top: 1400px; width: 730px; border-top: 3px solid #1f6e46; padding-top: 14px; font: 400 28px Inter, sans-serif; color: #3c4656; display: flex; justify-content: space-between; }
+.ft b { color: #14284b; font-weight: 700; }
+.shadow { filter: drop-shadow(0 26px 30px rgba(20,40,75,.22)); }
+
+.g-ttl { top: 452px; font-size: 92px; }
+.g-note { position: absolute; left: 210px; top: 820px; width: 600px; height: 300px; }
+.g-badge { position: absolute; left: 560px; top: 780px; background: #c0392b; color: #fff; font: 900 52px Inter, sans-serif; padding: 14px 26px; border-radius: 16px; }
+</style>
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div class="frame"></div><div class="hd"><img class="lg" src="assets/logo.png" alt="" /><div><b>O Relator<i>✓</i></b><span>@orelatorbr</span></div></div>
+    <div class="kick">INFLAÇÃO EM 1 MINUTO</div>
+<h1 class="ttl g-ttl"><span style="color:#1f6e46">R$&nbsp;100</span><br/>compra menos</h1>
+<div class="ul" style="top:700px"></div>
+<div id="g-note" class="g-note shadow">
+<svg viewBox="0 0 600 300" width="600" height="300">
+  <defs>
+    <linearGradient id="nb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a6fa3"/><stop offset=".55" stop-color="#1b5584"/><stop offset="1" stop-color="#0f3c63"/></linearGradient>
+    <radialGradient id="ns" cx=".3" cy=".2" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="0" y="0" width="600" height="300" rx="22" fill="url(#nb)"/>
+  <rect x="18" y="18" width="564" height="264" rx="14" fill="none" stroke="#e7f3fb" stroke-width="4" stroke-dasharray="2 8"/>
+  <circle cx="440" cy="150" r="92" fill="#e7f3fb" opacity=".25"/>
+  <text x="440" y="178" text-anchor="middle" font-family="Playfair Display" font-weight="900" font-size="96" fill="#fff">100</text>
+  <text x="48" y="92" font-family="Inter" font-weight="900" font-size="54" fill="#fff">R$ 100</text>
+  <rect x="0" y="0" width="600" height="300" rx="22" fill="url(#ns)"/>
+</svg></div>
+<div id="g-badge" class="g-badge">−4,63%</div>
+    <div class="ft"><span>Fonte: IBGE, IPCA out/2026</span><b>@orelatorbr</b></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#g-note", { rotationY: -18, rotationX: 8, scale: 1, transformPerspective: 900 }, { rotationY: 14, rotationX: 4, scale: 0.72, duration: 4.1, ease: "power1.inOut" }, 0);
+    tl.fromTo("#g-badge", { opacity: 0, scale: 0.6, rotation: -8 }, { opacity: 1, scale: 1, rotation: -8, duration: 0.35, ease: "back.out(2.5)" }, 2.5);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

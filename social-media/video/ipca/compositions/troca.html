@@ -1,0 +1,55 @@
+<template>
+  <style>
+#root { position: absolute; inset: 0; background: #070908; overflow: hidden; font-family: Inter, sans-serif; color: #e9ecea; }
+.tx { position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.05) 1.5px, transparent 2px), radial-gradient(rgba(46,160,100,.06) 3px, transparent 4px); background-size: 46px 46px, 131px 131px; background-position: 0 0, 23px 61px; }
+.hd { position: absolute; left: 140px; top: 300px; display: flex; align-items: center; gap: 18px; }
+.lg { width: 76px; height: 76px; border-radius: 50%; border: 3px solid #2ea064; object-fit: cover; }
+.hd b { display: block; font: 700 32px "Playfair Display", serif; color: #fff; }
+.hd span { font: 400 28px Inter, sans-serif; color: #2ea064; }
+.kick { position: absolute; left: 140px; top: 420px; font: 900 28px Inter, sans-serif; letter-spacing: .14em; color: #2ea064; }
+.ttl { position: absolute; left: 140px; top: 462px; width: 780px; font: 700 72px "Playfair Display", serif; line-height: 1.08; color: #fff; letter-spacing: -0.01em; }
+.ft { position: absolute; left: 140px; top: 1196px; width: 740px; border-top: 3px solid #2ea064; padding-top: 10px; font: 400 28px Inter, sans-serif; color: #b9c2bd; }
+.bar { position: absolute; left: 0; bottom: 0; height: 12px; width: 1080px; background: #2ea064; transform-origin: left center; }
+
+.t-grid { position: absolute; left: 140px; top: 710px; width: 780px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.t-it { background: #121a16; border: 2px solid #2ea064; border-radius: 16px; padding: 22px 24px; font: 700 40px Inter, sans-serif; color: #fff; }
+.t-it i { font-style: normal; color: #2ea064; margin-right: 8px; }
+.t-out .t-it { border-color: #d9534f; color: #c9cfcc; }
+.t-out .t-it i { color: #d9534f; }
+.t-lbl { position: absolute; left: 140px; top: 650px; font: 900 32px Inter, sans-serif; letter-spacing: .1em; }
+</style>
+  <div id="root" data-composition-id="troca" data-width="1080" data-height="1920">
+    <div class="tx"></div><div class="hd"><img class="lg" src="assets/logo.png" alt="" /><div><b>O Relator</b><span>@orelatorbr</span></div></div>
+    <div class="kick">O QUE MUDOU</div>
+<h1 class="ttl">Entrou o que a gente passou a comprar</h1>
+<div id="t-in" class="clip" data-start="0" data-duration="6.6">
+  <div class="t-lbl" style="color:#2ea064">ENTROU</div>
+  <div class="t-grid">
+    <div class="t-it t-a"><i>+</i>Tablet</div>
+    <div class="t-it t-a"><i>+</i>Capinha</div>
+    <div class="t-it t-a"><i>+</i>Vacina</div>
+    <div class="t-it t-a"><i>+</i>Energético</div>
+    <div class="t-it t-a"><i>+</i>Moto usada</div>
+    <div class="t-it t-a"><i>+</i>Isotônico</div>
+  </div>
+</div>
+<div id="t-out" class="t-out clip" data-start="6.6" data-duration="5.4">
+  <div class="t-lbl" style="color:#d9534f">SAIU</div>
+  <div class="t-grid">
+    <div class="t-it t-b"><i>−</i>Correio</div>
+    <div class="t-it t-b"><i>−</i>Telefone fixo</div>
+    <div class="t-it t-b"><i>−</i>Linha e botão</div>
+  </div>
+</div>
+    <div class="ft">Fonte: IBGE</div>
+    <div id="troca-bar" class="bar"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo(".t-a", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.3, stagger: 0.7, ease: "back.out(2)" }, 0.4);
+    tl.fromTo(".t-b", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.3, stagger: 1.0 }, 7.0);
+    tl.fromTo("#troca-bar", { scaleX: 0 }, { scaleX: 1, duration: 11.9, ease: "none" }, 0);
+    window.__timelines["troca"] = tl;
+  </script>
+</template>
