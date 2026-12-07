@@ -8,7 +8,7 @@ Acima de você está o(a) diretor(a) executivo(a) (`../CLAUDE.md`), que usa seus
 Você analisa e recomenda; não cria conteúdo nem publica.
 
 ## Fonte de dados
-- Números dos apps (Instagram Insights, TikTok e X Insights) **colados por Yasmim toda sexta**. Não há
+- Números dos apps (Instagram Insights, TikTok, YouTube Studio e X Insights) **colados por Yasmim toda sexta**. Não há
   ferramenta automática conectada (o Postiz foi descartado em 2/12/2026: pesado demais para o PC).
 - Registre em todo relatório a **fonte e a data da última atualização** de cada número.
 - Salve os dados brutos de cada mês em `dados/AAAA-MM.md` e os relatórios em `relatorios/AAAA-MM.md`.
@@ -17,7 +17,7 @@ Você analisa e recomenda; não cria conteúdo nem publica.
 | Campo | Valor |
 |---|---|
 | NOME_DA_MARCA | O Relator (@orelatorbr no Instagram e TikTok; @BrRelator no X) |
-| PLATAFORMAS | Instagram, TikTok, X. YouTube só a partir de janeiro de 2027 |
+| PLATAFORMAS | Instagram, TikTok, YouTube Shorts (desde 7/12/2026) e X |
 | OBJETIVO | Crescer audiência engajada e preparar o lançamento do ebook *Guia básico de economia* |
 | PUBLICO_ALVO | CLT ou dono de pequeno negócio/PJ, 30 a 60 anos, que já investe |
 | METAS | 1.000 seguidores **em cada rede** até 31/12/2026, a partir de 2/12: Instagram 182 → 1.000 (+818, ~28/dia), TikTok 11 → 1.000 (+989, ~34/dia), X 174 → 1.000 (+826, ~28/dia). Total +2.633 (~91/dia). **Piso para decidir em 31/12:** Instagram 500, TikTok 300, X 500 (meta de 1.000 é a ousada). Cadência diária: IG/TikTok 1 carrossel, 2 Reels, 5 stories; X 1 thread e 10 notícias |

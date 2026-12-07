@@ -1,11 +1,11 @@
 # Bot Relator → Telegram
 
-| Quando (Brasília) | Script | O quê |
-|---|---|---|
-| Dia de pregão, 08:00 | `noticias.py` | **Resumo do dia**: até 8 notícias, cada uma com título, fonte, horário, tema, link e uma linha de **efeito no bolso** |
-| **Todo dia, 07:10 às 20:10, de hora em hora** | `tempo_real.py` | **Alertas**: até 3 notícias novas e relevantes por rodada, cada uma numa mensagem, com efeito no bolso |
-| Dia de pregão, 10:20 | `dolar.py abertura` | Dólar: boletim de abertura da PTAX (Banco Central) e variação sobre a PTAX anterior |
-| Dia de pregão, 13:30 | `dolar.py fechamento` | Dólar: PTAX de fechamento e variação do dia |
+| Quando (Brasília)                             | Script                | O quê                                                                                                                 |
+| --------------------------------------------- | --------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| Dia de pregão, 08:00                          | `noticias.py`         | **Resumo do dia**: até 8 notícias, cada uma com título, fonte, horário, tema, link e uma linha de **efeito no bolso** |
+| **Todo dia, 07:10 às 20:10, de hora em hora** | `tempo_real.py`       | **Alertas**: até 3 notícias novas e relevantes por rodada, cada uma numa mensagem, com efeito no bolso                |
+| Dia de pregão, 10:20                          | `dolar.py abertura`   | Dólar: boletim de abertura da PTAX (Banco Central) e variação sobre a PTAX anterior                                   |
+| Dia de pregão, 13:30                          | `dolar.py fechamento` | Dólar: PTAX de fechamento e variação do dia                                                                           |
 
 ### Linha editorial
 

@@ -3,5 +3,13 @@
     "bot-noticias/",
     "social-media/video/.venv-whisper/",
     "social-media/video/VoiceStudio/"
-  ]
+  ],
+  "promptDelete": false,
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "2",
+    "downscalePercent": 100
+  }
 }

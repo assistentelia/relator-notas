@@ -15,7 +15,7 @@ status: roteiro aprovado por Yasmim em 3/12; aguardando gravação da voz
 
 Quatro produtos podem pesar no seu bolso.
 
-O motivo é o dólar: cinco e cinquenta e nove. Caiu do pico, mas está onze por cento acima de vinte e três de outubro.
+O motivo é o dólar: cinco e sessenta e nove. Caiu do pico, mas está treze por cento acima de vinte e três de outubro.
 
 Pão e massas: muito trigo vem de fora.
 
@@ -39,8 +39,8 @@ Tempos estimados pelo número de palavras. Ajustar pela gravação real.
 
 | # | Tempo | Cena | Fala | Texto na tela | Visual | Rodapé |
 |---|---|---|---|---|---|---|
-| 1 | 0–3 s | **Gancho** | Quatro produtos podem pesar no seu bolso. | **4 produtos** podem pesar no seu bolso | Carrinho já na tela com os 4 itens; selo com o número 4. Cena `gancho` + carrinho da cena `mede` | Fonte: Banco Central, PTAX (2/12/2026) |
-| 2 | 3–13 s | **O motivo** | O motivo é o dólar: cinco e cinquenta e nove. Caiu do pico, mas está onze por cento acima de vinte e três de outubro. | Dólar: **R$ 5,59** (2/12) → **+11%** desde 23/10 | Linha com 3 pontos: 5,04 (23/10), 5,97 (23/11) e 5,59 (2/12). Gráfico da cena `numero` | Fonte: Banco Central, PTAX venda (2/12/2026) |
+| 1 | 0–3 s | **Gancho** | Quatro produtos podem pesar no seu bolso. | **4 produtos** podem pesar no seu bolso | Carrinho já na tela com os 4 itens; selo com o número 4. Cena `gancho` + carrinho da cena `mede` | Fonte: Banco Central, PTAX (4/12/2026) |
+| 2 | 3–13 s | **O motivo** | O motivo é o dólar: cinco e sessenta e nove. Caiu do pico, mas está treze por cento acima de vinte e três de outubro. | Dólar: **R$ 5,69** (4/12) → **+13%** desde 23/10 | Linha com 3 pontos: 5,04 (23/10), 5,97 (23/11) e 5,69 (4/12). Gráfico da cena `numero` | Fonte: Banco Central, PTAX venda (4/12/2026) |
 | 3 | 13–16 s | **Pão e massas** | Pão e massas: muito trigo vem de fora. | 1. **Pão e massas** | Pão cai no carrinho; etiqueta "trigo importado" | Fonte: Conab (nov/2026) e Cepea (24/11/2026) |
 | 4 | 16–19 s | **Óleo de soja** | Óleo: a soja tem preço mundial. | 2. **Óleo de soja** | Garrafa cai no carrinho; globo pequeno ao lado | Fonte: Cepea, via Agrimídia (30/11/2026) |
 | 5 | 19–22 s | **Carne** | Carne: o Brasil também vende para fora. | 3. **Carne** | Carne cai no carrinho; seta saindo do Brasil (`br-path.txt`) | Fonte: FGV, via InfoMoney (25/11/2026); Farmnews/Cepea (nov/2026) |
@@ -53,8 +53,8 @@ Todas as cenas levam @orelatorbr no rodapé. Cenas em `código` são do projeto 
 
 ## Números em destaque
 
-- R$ 5,59: PTAX de venda de 2/12/2026 (5,5912)
-- +11%: 5,5912 ÷ 5,0377 (23/10/2026)
+- R$ 5,69: PTAX de venda de 4/12/2026 (5,6934)
+- +13%: 5,6934 ÷ 5,0377 (23/10/2026)
 - R$ 21: 800 × 2,6% = 20,80. O BC estima 2,6 pontos na alimentação em casa, em 12 meses, a cada 10% de alta do dólar
 - R$ 250 e R$ 0,25: 5.000 × 5% = 250; 250 ÷ 1.000 = 0,25. Os 5% são hipótese nossa e valem com o preço de venda parado
 
@@ -62,8 +62,8 @@ Todas as cenas levam @orelatorbr no rodapé. Cenas em `código` são do projeto 
 
 4 produtos podem pesar no seu bolso. 🛒
 
-O motivo é o dólar: R$ 5,59 em 2/12.
-Caiu do pico de novembro (R$ 5,97). Mas está 11% acima de 23/10. 💵
+O motivo é o dólar: R$ 5,69 em 4/12.
+Caiu do pico de novembro (R$ 5,97). Mas está 13% acima de 23/10. 💵
 
 Quem sente:
 🍞 Pão e massas: boa parte do trigo vem de fora.
@@ -83,7 +83,7 @@ Safra, oferta de gado, estoque e concorrência também mexem no preço.
 
 Qual desses quatro mais pesa na sua compra? Conta aqui.
 
-Fontes: Banco Central (PTAX de 2/12/2026 e Relatório de Política Monetária de março/2026), Conab (nov/2026), Cepea (via Folha Agrícola, Agrimídia e Farmnews, nov/2026) e FGV (via InfoMoney, 25/11/2026). Cálculos: O Relator.
+Fontes: Banco Central (PTAX de 4/12/2026 e Relatório de Política Monetária de março/2026), Conab (nov/2026), Cepea (via Folha Agrícola, Agrimídia e Farmnews, nov/2026) e FGV (via InfoMoney, 25/11/2026). Cálculos: O Relator.
 
 #dólar #economia #inflação
 
