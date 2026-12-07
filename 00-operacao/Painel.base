@@ -1,0 +1,56 @@
+filters:
+  and:
+    - file.inFolder("00-operacao/tarefas")
+    - 'tipo == "tarefa"'
+formulas:
+  semaforo: 'if(feito, "✅", if(status == "Bloqueado", "⛔", if(prazo && date(prazo) < today(), "🔴 atrasada", if(status == "Depois", "💤", "⏳"))))'
+  dias: 'if(prazo, (date(prazo) - today()).days, "")'
+properties:
+  note.feito:
+    displayName: "Feito?"
+  formula.semaforo:
+    displayName: "Situação"
+  formula.dias:
+    displayName: "Dias até o prazo"
+views:
+  - type: kanban
+    name: "Quadro"
+    groupBy:
+      property: note.status
+      direction: ASC
+    groupOrder:
+      - Fazendo
+      - A fazer
+      - Bloqueado
+      - Feito
+      - Depois
+    order:
+      - file.name
+      - dono
+      - prazo
+      - formula.semaforo
+  - type: table
+    name: "Checklist (o que falta)"
+    filters:
+      and:
+        - 'feito == false'
+        - 'status != "Depois"'
+    sort:
+      - property: prazo
+        direction: ASC
+    order:
+      - feito
+      - file.name
+      - formula.semaforo
+      - dono
+      - prazo
+      - formula.dias
+      - prioridade
+    summaries:
+      feito: Unchecked
+  - type: table
+    name: "Lista depois"
+    filters: 'status == "Depois"'
+    order:
+      - file.name
+      - dono
