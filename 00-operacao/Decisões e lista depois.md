@@ -20,6 +20,7 @@ atualizado: 2026-12-07
 
 - **7/12:** carrossel do Simples **já estava postado**, com slides 1 e 5 corrigidos (confirmado por Yasmim). Reconstrução 3D cancelada; prioridade volta ao **áudio do dólar** (13h).
 - **7/12:** tom de voz do Relator (skill `relator-tom-de-voz`) gravado na memória dos agentes que escrevem texto público: Social Media (arquivo importado no `CLAUDE.md`), orquestrador (regras de conformidade) e bot Relator Notícias (bloco compacto no prompt, só no `agentes-relator`). Métricas e Cibersegurança ficam de fora. Cópia manual em `00-operacao/marca/tom-de-voz-relator.md`: se a skill mudar, atualizar o arquivo.
+- **7/12:** skill de terceiros `last30days` (pesquisa de tendências, v4.9.0) copiada **só para o Social Media** (`social-media/.claude/skills/last30days/`), com regras de segurança no `CLAUDE.md` (sem cookies, sem setup, sem dado interno no tema). Métricas ficou de fora: não encaixa na regra de só usar dado com fonte e data. Ainda **não testada**: rodar com 1 tema brasileiro antes de confiar.
 
 ## Lista "depois"
 - [ ] (7/12) Trello como painel a mais do cronograma. **Não recomendado pelo diretor:** 3ª cópia da grade, sem dono de atualização. Só volta se substituir a página do calendário ou se o Henrique usar.
