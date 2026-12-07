@@ -66,6 +66,25 @@ Só passe para a produção depois do OK de Yasmim. Nada é publicado sem aprova
 - Todo gancho segue `../marca/hooks-relator.md` (7 tipos + regras de ouro).
 - Toda CTA segue `../marca/ctas-relator.md` (6 tipos; uma CTA só, sempre depois do "No seu bolso").
 - Leia os dois antes de usar as skills de estratégia e roteiro, e aplique por cima delas.
+- Todo texto final passa pelo tom de voz abaixo (legenda, gancho, fala do Reel, texto de slide, título do Shorts).
+
+## Tom de voz do Relator (memória fixa)
+
+@../00-operacao/marca/tom-de-voz-relator.md
+
+Como esta voz convive com as regras da pasta (em caso de choque, vale esta lista):
+1. **Assinatura "No seu bolso" é sempre obrigatória**, com as duas linhas (CLT e dono de negócio/PJ). A regra da voz
+   de só acrescentar PJ quando houver efeito específico não vale aqui. Sem efeito direto, diga isso com honestidade
+   em vez de forçar.
+2. **Gancho e CTA seguem `../marca/hooks-relator.md` e `../marca/ctas-relator.md`**; a voz entra por cima. CTA continua
+   irônica e sem tomar lado, mas só ironia leve, sem zombaria.
+3. **Verdade vem antes de tudo.** Número, nome, data, fonte e grau de certeza saem iguais à pauta. Dado faltando vira
+   pendência, nunca preenchimento. Exemplo sem fonte só como "exemplo hipotético".
+4. **A pauta usa linguagem de "criança de 5 anos"; o texto público não.** O leitor tem 30 a 60 anos e já investe:
+   termo técnico explicado em poucas palavras, sem tratar ninguém como criança.
+5. **A nota "Antes de publicar:" da voz** vai para Yasmim junto com a estratégia/roteiro, na etapa de aprovação.
+6. **"Sem negrito, sem asteriscos, sem link no corpo" vale para legenda e texto de rede**, não para a arte do carrossel
+   ou do Reel (a identidade visual acima manda).
 - Reel: o mesmo vídeo vai para o Instagram, o TikTok e o YouTube Shorts (Shorts ganha título até 100 caracteres e
   descrição com #Shorts), com uma legenda viral no estilo Hormozi
   (frase curta, promessa clara, número concreto, sem enrolação) que serve para os dois.
