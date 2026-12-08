@@ -58,6 +58,15 @@ Só passe para a produção depois do OK de Yasmim. Nada é publicado sem aprova
   "O Relator ✓ @orelatorbr", rótulo do tema em verde e caixa-alta, título serifado azul-marinho em negrito,
   linha verde de destaque, texto sem serifa, rodapé com "Fonte: … (data)" + @orelatorbr.
   Carrossel: numeração n/total no topo.
+- **Vídeos (Reels/TikTok/Shorts), desde 8/12/2026 — modelo estético** (referência em
+  `video/_referencia-estetica/quadros-referencia.jpg`; usar como estética, nunca copiar texto, voz ou marca d'água):
+  fundo azul-marinho escuro (cenas de contraste em creme claro), topo com selo "O RELATOR **EXPLICA**" + data
+  ("07 DEZ 2026") e barra de progresso verde fina; título em caixa-alta sem serifa, branco, com etiqueta verde
+  ("NO SEU BOLSO", "DOIS LADOS", "E AGORA?"); cartões brancos com ícone, título em negrito e subtítulo cinza
+  entrando um a um; **fonte + data em chip em toda cena** (canto inferior esquerdo); legenda falada em blocos
+  de 2–3 palavras em negrito, palavra-chave em verde; fecho em texto grande com termos-chave em verde.
+  Estrutura de blocos: O anúncio → Quem entra/afetados → Detalhe → Quanto → Dois lados → No seu bolso → E agora? (linha do tempo) → CTA binária.
+  Mantém-se: 1080x1920, assinatura "No seu bolso", @orelatorbr, voz de Yasmim. Carrosséis e stories seguem a identidade creme abaixo.
 - **Sempre usar** mockups, figuras, gráficos em movimento, mapas e ilustrações 3D. Nada de tela só com texto.
 - Assinatura obrigatória em toda peça: seção **"No seu bolso"** com o impacto **como CLT** e **como dono de negócio/PJ**.
 

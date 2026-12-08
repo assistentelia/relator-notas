@@ -20,6 +20,8 @@ atualizado: 2026-12-07
 
 - **7/12:** carrossel do Simples **já estava postado**, com slides 1 e 5 corrigidos (confirmado por Yasmim). Reconstrução 3D cancelada; prioridade volta ao **áudio do dólar** (13h).
 
+- **8/12:** vídeos passam a seguir o **modelo estético** do vídeo de referência (fundo escuro, selo "O Relator Explica", fonte por cena, blocos com etiqueta verde). Só estética: voz continua a de Yasmim; carrosséis e stories seguem creme. **Pendente:** confirmar se @relatorbr (dono do vídeo de referência) é conta de vocês ou um concorrente com o mesmo nome.
+
 ## Lista "depois"
 - [ ] (7/12) Trello como painel a mais do cronograma. **Não recomendado pelo diretor:** 3ª cópia da grade, sem dono de atualização. Só volta se substituir a página do calendário ou se o Henrique usar.
 - [ ] Testar carrossel 4:5 animado 3D com mockups no **próximo** carrossel (capa de referência em `social-media/posts/simples-3d/`; sem selo de verificado, cédulas sem texto falso, título em português).
