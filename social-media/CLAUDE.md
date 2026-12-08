@@ -66,7 +66,7 @@ Só passe para a produção depois do OK de Yasmim. Nada é publicado sem aprova
   entrando um a um; **fonte + data em chip em toda cena** (canto inferior esquerdo); legenda falada em blocos
   de 2–3 palavras em negrito, palavra-chave em verde; fecho em texto grande com termos-chave em verde.
   Estrutura de blocos: O anúncio → Quem entra/afetados → Detalhe → Quanto → Dois lados → No seu bolso → E agora? (linha do tempo) → CTA binária.
-  Mantém-se: 1080x1920, assinatura "No seu bolso", @orelatorbr. Narração: a definir (Yasmim ou Henrique; ver decisões 8/12). Carrosséis e stories seguem a identidade creme abaixo.
+  Mantém-se: 1080x1920, assinatura "No seu bolso", @orelatorbr. Narração: Henrique (desde 8/12). Carrosséis e stories seguem a identidade creme abaixo.
 - **Sempre usar** mockups, figuras, gráficos em movimento, mapas e ilustrações 3D. Nada de tela só com texto.
 - Assinatura obrigatória em toda peça: seção **"No seu bolso"** com o impacto **como CLT** e **como dono de negócio/PJ**.
 
@@ -85,5 +85,5 @@ Só passe para a produção depois do OK de Yasmim. Nada é publicado sem aprova
 - Sempre citar a fonte. Dados da B3 não podem ser usados sem licença (ver `../bot-noticias/README.md`).
 - **Criptomoedas:** fora de escopo por enquanto. Se a pauta for de cripto, avise e descarte.
 - Cada peça nova ganha a própria subpasta, com nome curto do tema.
-- Narração: Yasmim grava a própria voz. Transcreva com `video/transcrever.py` (Whisper, `video/.venv-whisper`) e
+- Narração: **Henrique** grava a própria voz (desde 8/12; antes era Yasmim). Transcreva com `video/transcrever.py` (Whisper, `video/.venv-whisper`) e
   sincronize cenas e legenda pela fala.
