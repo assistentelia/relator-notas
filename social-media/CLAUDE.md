@@ -66,7 +66,7 @@ Só passe para a produção depois do OK de Yasmim. Nada é publicado sem aprova
   entrando um a um; **fonte + data em chip em toda cena** (canto inferior esquerdo); legenda falada em blocos
   de 2–3 palavras em negrito, palavra-chave em verde; fecho em texto grande com termos-chave em verde.
   Estrutura de blocos: O anúncio → Quem entra/afetados → Detalhe → Quanto → Dois lados → No seu bolso → E agora? (linha do tempo) → CTA binária.
-  Mantém-se: 1080x1920, assinatura "No seu bolso", @orelatorbr, voz de Yasmim. Carrosséis e stories seguem a identidade creme abaixo.
+  Mantém-se: 1080x1920, assinatura "No seu bolso", @orelatorbr. Narração: a definir (Yasmim ou Henrique; ver decisões 8/12). Carrosséis e stories seguem a identidade creme abaixo.
 - **Sempre usar** mockups, figuras, gráficos em movimento, mapas e ilustrações 3D. Nada de tela só com texto.
 - Assinatura obrigatória em toda peça: seção **"No seu bolso"** com o impacto **como CLT** e **como dono de negócio/PJ**.
 
