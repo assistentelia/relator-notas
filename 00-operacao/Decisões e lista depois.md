@@ -1,11 +1,20 @@
 ---
 tipo: registro-operacao
-atualizado: 2026-12-07
+atualizado: 2026-12-15
 ---
 
 # Decisões e lista "depois"
 
 ## Decisões
+- **15/12:** prioridade do dia passa a ser o **mockup 3D do guia "Empreendedor: ganhe tempo na sua rotina"**
+  (lead magnet novo, baseado no Muse, enviado por Yasmim em .docx — não documentado até aqui em nenhuma pauta
+  ou decisão anterior). Confirmado por Yasmim que isso substitui a prioridade de hoje; nenhuma outra frente
+  avança até esta fechar. Entregue: canvas de design em `https://claude.ai/artifact/Qu91fU4Rrb7FG2NSF33Eyp`
+  (mockup visual, não é a peça final de publicação — produção real de carrossel/post segue com o Social Media).
+  Pendente: Yasmim decidir se esse guia vira produto paralelo ao ebook "Guia básico de economia" já em
+  lançamento, ou se substitui — duas ofertas simultâneas sem definição de prioridade é risco, não registrar
+  como "resolvido" até ela responder.
+
 - **7/12:** prioridade do dia trocada de GitHub para **reestruturar agentes**.
 - **7/12:** YouTube Shorts ativo: os 2 Reels do dia reaproveitados. Vídeo longo segue para janeiro/2027.
 - **7/12:** criado o subagente **Cibersegurança** (`seguranca/`): auditoria de senhas e acessos às segundas.
